@@ -47,9 +47,9 @@ void main() {
 
       expect(drug.spec, contains('2mg/V'));
       expect(drug.spec, contains('5mg/V'));
-      expect(drug.dose, contains('導入0.5mcg/kg/min'));
-      expect(drug.dose, contains('維持0.25mcg/kg/min'));
-      expect(drug.dose, contains('最大2.0mcg/kg/min'));
+      expect(drug.dose, contains('導入: 0.5γ'));
+      expect(drug.dose, contains('維持: 0.25γ'));
+      expect(drug.dose, contains('最大2.0γ'));
       expect(drug.searchText, contains('グリシン'));
       expect(drug.searchText, contains('硬膜外及びくも膜下へ絶対に投与しない'));
       expect(
@@ -69,9 +69,9 @@ void main() {
     test('モルヒネは経路別承認用量と遅発性呼吸抑制を示す', () {
       final drug = kAnalgesicDrugs.singleWhere((drug) => drug.name == 'モルヒネ');
 
-      expect(drug.dose, contains('皮下5-10mg'));
-      expect(drug.dose, contains('硬膜外2-6mg'));
-      expect(drug.dose, contains('くも膜下0.1-0.5mg'));
+      expect(drug.dose, contains('5-10mg を皮下注'));
+      expect(drug.dose, contains('硬膜外: 単回2-6mg'));
+      expect(drug.dose, contains('くも膜下: 単回0.1-0.5mg'));
       expect(drug.searchText, contains('数時間以上経過してから'));
       expect(
         drug.notes.any(
@@ -87,8 +87,8 @@ void main() {
     test('ペンタゾシンは成人承認用量を示し旧小児用量を使わせない', () {
       final drug = kAnalgesicDrugs.singleWhere((drug) => drug.name == 'ペンタゾシン');
 
-      expect(drug.dose, contains('成人15mg IM/SC'));
-      expect(drug.dose, contains('30-60mg IM/SC/IV'));
+      expect(drug.dose, contains('1回15mg を筋注'));
+      expect(drug.dose, contains('1回30-60mg を筋注'));
       expect(drug.searchText, contains('小児等には投与しないことが望ましい'));
       expect(drug.searchText, isNot(contains('小児0.5mg/kg')));
       expect(
@@ -100,7 +100,7 @@ void main() {
     test('ナロキソンは電子添文量と少量タイトレーションを分離する', () {
       final drug = kAnalgesicDrugs.singleWhere((drug) => drug.name == 'ナロキソン');
 
-      expect(drug.dose, contains('成人0.2mg IV'));
+      expect(drug.dose, contains('1回0.2mg を静注'));
       expect(drug.dose, contains('2-3分間隔'));
       expect(drug.searchText, contains('呼吸抑制が再発'));
       expect(drug.searchText, contains('無効'));

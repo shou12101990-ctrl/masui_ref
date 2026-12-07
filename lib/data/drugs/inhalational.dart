@@ -6,16 +6,13 @@ const List<Drug> kInhalationalDrugs = [
     name: 'セボフルラン',
     brand: 'セボフレン',
     category: DrugCategory.inhalational,
-    dose:
-        '導入: 通常0.5-5.0%.\n'
-        '維持: 臨床徴候を観察しながら最小有効濃度に調節. 通常4.0%以下.',
+    dose: '1. 導入: 0.5-5.0%\n2. 維持: 最小有効濃度で維持, 通常4.0%以下\n3. MAC (添文18.2項): 4.3歳 2.49%, 47.5歳 1.71%, 71.4歳 1.48% (47.5歳は亜酸化窒素60-70%併用で0.66%)',
         doseLimit: '・維持濃度は通常4.0%以下\n・導入濃度は5.0%以下 (0.5-5.0%の範囲)',
     mechanism:
         '中枢神経系を可逆的に抑制し, 意識消失, 鎮痛, 筋弛緩を生じる. GABA-A受容体促進やグルタミン酸受容体抑制などが関与する.',
     packageInsertReviewed: true,
     packageInsertRevision: '2023年6月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/730119_1119702G1062_1_10',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/730119_1119702G1062_1_10',
     contraindications: [
       DrugContraindication(
         'ハロゲン化麻酔剤使用後に黄疸または原因不明の発熱がみられた患者',
@@ -67,13 +64,12 @@ const List<Drug> kInhalationalDrugs = [
     name: 'デスフルラン',
     brand: 'スープレン',
     category: DrugCategory.inhalational,
-    dose: '全身麻酔の維持のみ: 成人は3.0%で開始し, 臨床徴候に応じて調節. 亜酸化窒素併用の有無にかかわらず7.6%以下.',
+    dose: '1. 維持 (導入には使用しない): 3.0%で開始し調節, 亜酸化窒素併用の有無にかかわらず7.6%以下',
     doseLimit: '・維持濃度は亜酸化窒素併用の有無にかかわらず7.6%以下',
     mechanism: '低い血液/ガス分配係数により, 麻酔深度の調節と角醒が比較的速い揮発性吸入麻酔薬.',
     packageInsertReviewed: true,
     packageInsertRevision: '2024年1月改訂 第3版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/641754_1119703G1024_2_01',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/641754_1119703G1024_2_01',
     contraindications: [
       DrugContraindication(
         '本剤または他のハロゲン化麻酔剤に対する過敏症の既往',
@@ -125,13 +121,12 @@ const List<Drug> kInhalationalDrugs = [
     name: '笑気 (亜酸化窒素)',
     brand: '液化亜酸化窒素',
     category: DrugCategory.inhalational,
-    dose: '酸素と併用し, 酸素の吸気中濃度は必ず20%以上に保つ. 目的・患者状態に応じて酸素濃度を増加する.',
+    dose: '1. 全身麻酔・鎮痛: 酸素と併用し, 吸気中酸素濃度を必ず20%以上に保つ\n2. 用量調節: 使用目的・患者の状態に応じて酸素濃度を増加 (亜酸化窒素側の濃度の数値規定はない)',
     doseLimit: '・吸気酸素濃度を20%以上に保つ (亜酸化窒素は残り80%以下が上限の目安)',
     mechanism: 'NMDA受容体抑制等を介して鎮痛・麻酔作用を示す吸入ガス.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2024年1月改訂 第2版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530097_1116700X1061_1_10',
+    packageInsertRevision: '2026年11月改訂 第3版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530097_1116700X1061_1_11',
     cautiousUse: [
       'ビタミンB12欠乏症',
       '造血機能障害',
@@ -169,15 +164,12 @@ const List<Drug> kInhalationalDrugs = [
     spec: '20mg/V',
     dilution: '1V + 注射用水60mL',
     concentration: '0.333mg/mL',
-    dose:
-        '悪性高熱症: 初回1mg/kgを静注. 改善がなければ1mg/kgずつ追加し, 総量7mg/kgまで.\n'
-        '悪性症候群: 成人初回40mg, 改善がなければ20mgずつ追加. 1日200mgまで, 通常7日以内.',
+    dose: '1. 悪性高熱症: 初回1mg/kgをiv, 改善なければ1mg/kgずつ追加, 総量7mg/kgまで\n2. 悪性症候群: 成人初回40mgをiv, 改善なければ20mgずつ追加, 1日200mgまで (通常7日以内)',
         doseLimit: '・悪性高熱症: 総量7mg/kgまで\n・悪性症候群: 1日200mgまで, 通常7日以内',
     mechanism: '骨格筋の筋小胞体RyR1からのCa放出を抑制し, 過剰な筋収縮と代謝亢進を抑える.',
     packageInsertReviewed: true,
     packageInsertRevision: '2023年11月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/181251_1229402D1039_2_03',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/181251_1229402D1039_2_03',
     cautiousUse: [
       '肺機能障害, 特に閉塞性肺疾患',
       '心筋疾患による重篤な心機能障害',

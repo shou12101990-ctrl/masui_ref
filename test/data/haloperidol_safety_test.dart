@@ -13,8 +13,8 @@ void main() {
       expect(drug.category, DrugCategory.psychotropic);
       expect(drug.brand, 'セレネース');
       expect(drug.spec, contains('5mg/1ml'));
-      expect(drug.dose, contains('承認用量'));
-      expect(drug.dose, contains('周術期せん妄: 適応外'));
+      expect(drug.dose, contains('5mg/回'));
+      expect(drug.dose, contains('周術期せん妄の過活動型 (添文外)'));
       expect(text, contains('低活動型せん妄'));
       expect(text, contains('ルーチン予防には使用しない'));
     });

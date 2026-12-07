@@ -42,7 +42,7 @@ void main() {
 
     test('デスフルランは維持のみで3.0%開始・7.6%以下', () {
       final drug = kInhalationalDrugs.singleWhere((d) => d.name == 'デスフルラン');
-      expect(drug.dose, contains('維持のみ'));
+      expect(drug.dose, contains('導入には使用しない'));
       expect(drug.dose, contains('3.0%'));
       expect(drug.dose, contains('7.6%'));
       expect(drug.searchText, contains('導入には使用しない'));
@@ -86,7 +86,7 @@ void main() {
       expect(drug.spec, contains('50mg/5.0mL'));
       expect(drug.dose, contains('0.6mg/kg'));
       expect(drug.dose, contains('0.1-0.2mg/kg'));
-      expect(drug.dose, contains('7mcg/kg/min'));
+      expect(drug.dose, contains('7γ'));
       expect(drug.dose, contains('0.9mg/kg'));
       expect(drug.searchText, contains('tofモニタリングがない状況で持続投与しない'));
       expect(drug.searchText, contains('5mcg/kg/min'));
@@ -106,7 +106,7 @@ void main() {
       expect(drug.spec, contains('200mg/2mL'));
       expect(drug.spec, contains('500mg/5mL'));
       expect(drug.dose, contains('T2再出現後'));
-      expect(drug.dose, contains('1-2 PTC'));
+      expect(drug.dose, contains('PTC 1-2'));
       expect(drug.dose, contains('16mg/kg'));
       expect(text, isNot(contains('TOF 1以上で2mg/kg')));
       expect(text, isNot(contains('ROCアレルギーには等量SUG')));

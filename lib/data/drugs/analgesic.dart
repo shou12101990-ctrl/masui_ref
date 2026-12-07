@@ -9,13 +9,12 @@ const List<Drug> kAnalgesicDrugs = [
     spec: '0.1mg/2mL/A, 0.25mg/5mL/A',
     dilution: '電子添文: ブドウ糖液等で希釈可. 施設運用例は下記参照.',
     concentration: '50mcg/mL',
-    dose: '成人バランス麻酔: 導入1.5-8mcg/kg. 維持25-50mcg間欠又は0.5-5mcg/kg/h.',
+    dose: '1. バランス麻酔の導入: 1.5-8mcg/kg を緩徐静注\n2. バランス麻酔の維持: 25-50mcg を間欠静注 又は 0.5-5mcg/kg/h 持続\n3. 術後疼痛 (静注): 1-2mcg/kg 後 1-2mcg/kg/h\n4. 硬膜外: 単回25-100mcg 又は 25-100mcg/h 持続\n5. くも膜下: 単回5-25mcg',
     doseLimit: '・バランス麻酔維持: 間欠投与25-50mcgずつ, 持続0.5-5mcg/kg/hまで\n・術後疼痛の持続静注: 1-2mcg/kg/hまで\n・硬膜外: 単回100mcgまで又は持続100mcg/hまで\n・くも膜下: 単回25mcgまで',
     mechanism: 'μオピオイド受容体作動薬. 強力な鎮痛作用と用量依存性の呼吸抑制を示す.',
     packageInsertReviewed: true,
     packageInsertRevision: '2025年4月改訂 第4版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_8219400A1063_2_01',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_8219400A1063_2_01',
     contraindications: [
       DrugContraindication(
         '筋弛緩薬の使用が禁忌の患者',
@@ -88,13 +87,12 @@ const List<Drug> kAnalgesicDrugs = [
     spec: '2mg/V, 5mg/V',
     dilution: '生理食塩液又は5%ブドウ糖液で希釈. 施設例: 2mg/20mL, 5mg/50mL.',
     concentration: '施設例 100mcg/mL',
-    dose: '成人: 導入0.5mcg/kg/min. 維持0.25mcg/kg/minで開始し, 最大2.0mcg/kg/min.',
+    dose: '1. 導入: 0.5γ 持続静注 (挿管刺激が強いと予想される場合は1.0γ)\n2. 維持: 0.25γ で開始し2-5分間隔で調節, 最大2.0γ\n3. 麻酔が浅いときの単回追加: 0.5-1.0mcg/kg (導入前の単回は1.0mcg/kg を30-60秒)\n4. 小児 (1歳以上)の維持: 0.25γ で開始, 最大1.3γ',
     doseLimit: '・成人維持: 最大2.0mcg/kg/minまで\n・小児 (1歳以上)維持: 最大1.3mcg/kg/minまで\n・単回投与: 1.0mcg/kgを30-60秒かけて投与',
     mechanism: 'μオピオイド受容体作動薬. 血中・組織の非特異的エステラーゼで速やかに代謝される.',
     packageInsertReviewed: true,
     packageInsertRevision: '2024年6月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/800155_8219401D1021_1_12',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/800155_8219401D1021_1_12',
     contraindications: [
       DrugContraindication(
         '本剤成分又はフェンタニル系化合物への過敏症歴',
@@ -156,13 +154,12 @@ const List<Drug> kAnalgesicDrugs = [
     category: DrugCategory.analgesic,
     spec: '10mg/1mL/A, 50mg/5mL/A',
     concentration: '10mg/mL',
-    dose: '成人: 皮下5-10mg. 硬膜外2-6mg又は2-10mg/day. くも膜下0.1-0.5mg単回.',
+    dose: '1. 激しい疼痛時の鎮痛・鎮静: 1回5-10mg を皮下注 (麻酔補助では静注も可)\n2. 中等度から高度の癌疼痛 (持続点滴静注・持続皮下注): 1回50-200mg\n3. 硬膜外: 単回2-6mg, 持続は1日2-10mg\n4. くも膜下: 単回0.1-0.5mg',
     doseLimit: '・硬膜外: 単回2-6mgまで, 持続で1日10mgまで\n・くも膜下: 単回0.5mgまで, 原則として追加・持続投与は行わない',
     mechanism: '主にμオピオイド受容体を介して鎮痛・鎮静・呼吸抑制を示す強オピオイド.',
     packageInsertReviewed: true,
     packageInsertRevision: '2025年4月改訂 第4版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_8114401A1120_2_01',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_8114401A1120_2_01',
     contraindications: [
       DrugContraindication('重篤な呼吸抑制', '呼吸抑制をさらに増強するため.'),
       DrugContraindication('気管支喘息発作中', '気道分泌を妨げ, 発作を悪化させるおそれがあるため.'),
@@ -232,13 +229,12 @@ const List<Drug> kAnalgesicDrugs = [
     category: DrugCategory.analgesic,
     spec: '15mg/1mL/A',
     concentration: '15mg/mL',
-    dose: '鎮痛: 成人15mg IM/SC, 必要時3-4時間毎. 麻酔前投薬・補助: 30-60mg IM/SC/IV.',
+    dose: '1. 鎮痛 (各種癌・術後等): 1回15mg を筋注 又は 皮下注, 必要時3-4時間毎\n2. 麻酔前投薬・麻酔補助: 1回30-60mg を筋注, 皮下注 又は 静注',
     doseLimit: '・鎮痛: 1回15mg, 3-4時間毎に反復\n・麻酔前投薬・麻酔補助: 1回60mgまで',
     mechanism: '主にκオピオイド受容体作動作用を示し, μ受容体には部分作動・拮抗的に働く.',
     packageInsertReviewed: true,
     packageInsertRevision: '2024年3月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/730119_1149401A1027_2_05',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/730119_1149401A1027_2_05',
     contraindications: [
       DrugContraindication('本剤成分への過敏症歴', '重篤な過敏反応を起こすおそれがあるため.'),
       DrugContraindication('頭部傷害又は頭蓋内圧亢進', '頭蓋内圧をさらに上昇させることがあるため.'),
@@ -289,11 +285,12 @@ const List<Drug> kAnalgesicDrugs = [
     category: DrugCategory.analgesic,
     spec:
         '注 100mg/2ml/A. 内服: トラマール(OD)25/50mg・ワントラム100mg(徐放)・トラムセット配合錠(トラマドール37.5mg+アセトアミノフェン325mg)',
-    dose:
-        '注 100-150mgを筋注 or 緩徐に静注 (1日400mgまで). 内服 1回25-100mgを1日4回 (高齢者300mg・最大400mg)',
+    dose: '1. 術後・癌疼痛 (トラマール注): 1回100-150mg を筋注, 必要時4-5時間毎\n2. 癌疼痛・慢性疼痛 (トラマールOD錠): 1日100-300mg を4回分割 (1回100mg・1日400mgまで)\n3. 同 (ワントラム 徐放): 1日1回100-300mg (1日400mgまで)\n4. 非がん性慢性疼痛 (トラムセット): 1回1錠を1日4回, 4時間以上あける (1回2錠・1日8錠まで)\n5. 抜歯後の疼痛 (トラムセット): 1回2錠, 追加は4時間以上あけ1日8錠まで',
         doseLimit: '・注射: 1回100-150mg, 4-5時間毎に反復\n・内服 (トラマール): 1回100mgまで, 4-6時間ごとに1日4回まで (1日400mgまで, 高齢者は1日300mgを目安)\n・ワントラム (徐放): 1日1回, 1日400mgまで\n・トラムセット: 1回2錠まで, 4時間以上あけて, 1日8錠まで',
     mechanism:
         'μオピオイド受容体への弱い作動＋セロトニン/ノルアドレナリン再取り込み阻害 (下行性疼痛抑制系の賦活)の二重機序. 活性代謝物M1 (CYP2D6で生成)がμ作用の主体. 非麻薬性 (麻薬指定なし)',
+    packageInsertRevision: '2024年6月改訂 第2版 (トラマール注100)',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530263_1149400A1049_1_16',
     notes: [
       DrugNote(
         '適応疾患',
@@ -334,9 +331,11 @@ const List<Drug> kAnalgesicDrugs = [
     spec: '25mg/10ml',
     dilution: '原液',
     concentration: '2.5mg/ml',
-    dose: '制吐 0.625-2.5mg iv (2.5mgを超えない)',
+    dose: '1. 麻酔前投薬: 0.05-0.1mg/kg を麻酔開始30-60分前に筋注\n2. フェンタニル併用の導入麻酔: 0.25-0.5mg/kg を緩徐静注 又は 点滴静注\n3. 局所麻酔の補助: 0.25mg/kg を緩徐静注 (フェンタニルクエン酸塩7.85mcg/kg と併用)\n4. 制吐 (添文外): 1回0.625-2.5mg を静注',
     doseLimit: '・制吐: 1回0.625-2.5mg, 2.5mgを超えない (添文外)',
     mechanism: '最後野のCTZでドパミンD2受容体を拮抗して制吐 (ブチロフェノン系)',
+    packageInsertRevision: '2024年3月改訂 第2版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530258_1119401A1036_3_04',
     notes: [
       DrugNote(
         '用量',
@@ -354,9 +353,11 @@ const List<Drug> kAnalgesicDrugs = [
     brand: 'アセリオ',
     category: DrugCategory.analgesic,
     spec: '1000mg/100ml (バッグ製剤)',
-    dose: '成人 300-1000mgを15minでiv, 4hおき, 最大4000mg/day',
+    dose: '1. 成人の疼痛: 1回300-1000mg を15分で点滴, 4-6時間以上あけて1日4000mgまで\n2. 成人の発熱: 1回300-500mg, 原則1日2回まで (1日1500mgまで)\n3. 体重50kg未満の成人: 1回15mg/kg まで (1日60mg/kgまで)\n4. 2歳以上の幼児・小児: 1回10-15mg/kg (1日60mg/kgまで, 成人用量を超えない)\n5. 2歳未満の乳児: 1回7.5mg/kg (1日30mg/kgまで)',
     doseLimit: '・成人 (50kg以上): 1回1000mgまで, 4-6時間以上あけて, 1日4000mgまで\n・成人 (50kg未満)・小児 (2歳以上): 15mg/kg/回まで, 4-6時間以上あけて, 1日60mg/kgまで\n・小児 (2歳未満): 7.5mg/kg/回, 4-6時間以上あけて, 1日30mg/kgまで\n・投与時間: 15分かけて点滴',
     mechanism: '視床・大脳皮質の痛覚閾値を高めることによる鎮痛と推定',
+    packageInsertRevision: '2026年8月改訂 第4版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/470034_1141400A2020_1_07',
     notes: [
       DrugNote(
         '用量',
@@ -374,8 +375,10 @@ const List<Drug> kAnalgesicDrugs = [
     category: DrugCategory.analgesic,
     spec: '50mg/5ml/A',
     dilution: '原液もしくはNS100ml',
-    dose: '成人 50mg/回を1分以上かけて緩徐にiv (経口不可/効果不十分時)',
+    dose: '1. 術後・各種癌の鎮痛: 1回50mg をできるだけゆっくり静注, その後必要に応じて反復',
     mechanism: 'PG合成阻害による鎮痛 (NSAIDs)',
+    packageInsertRevision: '2024年10月改訂 第2版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/200022_1149407A1040_1_11',
     notes: [
       DrugNote(
         '薬物動態 / 性質',
@@ -399,7 +402,7 @@ const List<Drug> kAnalgesicDrugs = [
     brand: 'ボルタレン',
     category: DrugCategory.analgesic,
     spec: '錠25mg / 坐剤 (サポ) 12.5・25・50mg',
-    dose: '内服 1日75-100mgを3回分割, 頓用は1回25-50mg. 坐剤は成人1回25-50mgを1日1-2回直腸内挿入 (小児 0.5-1.0mg/kgを1日1-2回)',
+    dose: '1. 関節リウマチ・変形性関節症等の鎮痛・消炎 (錠): 1日75-100mg を原則3回分割 (頓用は1回25-50mg)\n2. 急性上気道炎の緊急解熱 (錠): 1回25-50mg を頓用, 原則1日2回まで (1日100mgまで)\n3. 術後等の鎮痛・消炎 (坐剤): 1回25-50mg を1日1-2回 直腸内挿入\n4. 坐剤 (小児): 1回0.5-1.0mg/kg を1日1-2回',
     doseLimit: '・内服: 1日75-100mgを3回に分割 (頓用: 1回25-50mg, 1日2回, 100mgまで)\n・坐剤: 1回25-50mgを1日1-2回まで\n・坐剤 (小児): 0.5-1.0mg/kgを1日1-2回まで',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -408,7 +411,8 @@ const List<Drug> kAnalgesicDrugs = [
     ),
     mechanism: 'COX阻害によるPG合成抑制 (酸性NSAIDs). 抗炎症・解熱・鎮痛',
     packageInsertReviewed: true,
-    packageInsertRevision: '2024年10月改訂 第2版 (ボルタレンサポ)',
+    packageInsertRevision: '2024年10月改訂 第2版 (ボルタレン錠・ボルタレンサポ)',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/300242_1147700J1057_2_17',
     contraindications: [
       DrugContraindication('消化性潰瘍のある患者', 'PG合成阻害で粘膜防御が低下し, 潰瘍を悪化させるため.'),
       DrugContraindication('重篤な血液の異常', '血液障害を増悪させるおそれがあるため.'),
@@ -457,7 +461,7 @@ const List<Drug> kAnalgesicDrugs = [
     brand: 'セレコックス',
     category: DrugCategory.analgesic,
     spec: '錠100mg / 200mg',
-    dose: '手術後・外傷後・抜歯後: 初回400mg, 以降1回200mgを1日2回 (6時間以上あける). 頓用は初回400mg, 以降200mgを6時間以上あけて1日2回まで',
+    dose: '1. 術後・外傷後・抜歯後の消炎・鎮痛: 初回400mg, 2回目以降は1回200mg を1日2回 (6時間以上あける)\n2. 同 頓用: 初回400mg, 以降200mg を6時間以上あけて1日2回まで\n3. 関節リウマチ: 1回100-200mg を1日2回 朝夕食後\n4. 変形性関節症・腰痛症・肩関節周囲炎・頸肩腕症候群・腱鞘炎: 1回100mg を1日2回 朝夕食後',
     doseLimit: '・術後・外傷後・抜歯後: 初回400mg, 以降1回200mgを6時間以上あけて1日2回まで',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -467,6 +471,7 @@ const List<Drug> kAnalgesicDrugs = [
     mechanism: 'COX-2選択的阻害によるPG合成抑制. COX-1は温存され消化管粘膜防御・血小板機能への影響が少ない',
     packageInsertReviewed: true,
     packageInsertRevision: '2025年7月改訂 第6版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/671450_1149037F1020_2_05',
     contraindications: [
       DrugContraindication('本剤成分又はスルホンアミドへの過敏症歴', '重篤な過敏反応を起こすおそれがあるため.'),
       DrugContraindication('アスピリン喘息又はその既往', '重篤な発作を誘発するため.'),
@@ -505,13 +510,12 @@ const List<Drug> kAnalgesicDrugs = [
     category: DrugCategory.analgesic,
     spec: '0.2mg/1mL/A',
     concentration: '0.2mg/mL',
-    dose: '成人0.2mg IV. 不十分なら2-3分間隔で0.2mgを1-2回追加.',
+    dose: '1. 麻薬による呼吸抑制・覚醒遅延の改善: 1回0.2mg を静注\n2. 効果不十分時の追加: 2-3分間隔で0.2mg を1-2回',
     doseLimit: '・追加投与: 2-3分間隔で0.2mgずつ, 1-2回まで追加',
     mechanism: 'オピオイド受容体拮抗薬. 麻薬による呼吸抑制及び覚醒遅延を改善する.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2021年12月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530258_2219402A1049_1_01',
+    packageInsertRevision: '2021年12月作成 第1版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530258_2219402A1049_1_01',
     contraindications: [
       DrugContraindication('本剤成分への過敏症歴', '重篤な過敏反応を起こすおそれがあるため.'),
       DrugContraindication(

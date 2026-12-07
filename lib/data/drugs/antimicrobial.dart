@@ -10,10 +10,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '20万単位/V, 100万単位/V (用時溶解の粉末)',
     dilution: '筋注: 日局生理食塩液または注射用水に溶解. 点滴静注: 生理食塩液またはブドウ糖注射液に溶解',
     concentration: '用時溶解のため濃度は希釈量により可変. 100万単位はカリウムとして約59.8mg (1.53mEq) を含有',
-    dose: '・一般感染症 (筋注): 1回30-60万単位を1日2-4回筋肉内注射\n'
-        '・重症感染症 (化膿性髄膜炎・感染性心内膜炎): 1回400万単位を1日6回点滴静注 (1日2400万単位)\n'
-        '・梅毒: 1回300-400万単位を1日6回点滴静注\n'
-        '・年齢, 症状により適宜増減',
+    dose: '1. 一般感染症: 1回30-60万単位を1日2-4回 筋注\n2. 化膿性髄膜炎: 1回400万単位を1日6回 点滴静注\n3. 感染性心内膜炎: 1回400万単位を1日6回 点滴静注 (上限1回500万単位, 1日3000万単位)\n4. 梅毒: 1回300-400万単位を1日6回 点滴静注',
         doseLimit: '・重症感染症 (化膿性髄膜炎, 感染性心内膜炎): 1回400万単位, 1日6回まで (1日2400万単位)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -26,8 +23,8 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '感染症治療目的の投与は手術当日も中断せず継続する. 手術部位感染 (SSI) 予防の第一選択は通常セファゾリンであり, ペニシリンGはルーチンの周術期予防抗菌薬としては用いない. カリウム塩製剤 (100万単位あたりK 59.8mg, 1.53mEq) であり急速静注はカリウム性不整脈・心停止のリスクがあるため, 麻酔導入前後を含め必ず希釈して緩徐に投与する. ペニシリンアレルギーの既往がある場合は周術期抗菌薬をバンコマイシン・クリンダマイシン等へ変更する.',
     mechanism: '細胞壁合成酵素であるペニシリン結合蛋白 (PBP) に結合しトランスペプチダーゼ (架橋形成) を阻害し, 細菌を溶菌させる (殺菌的)',
     packageInsertReviewed: true,
-    packageInsertRevision: '2023年6月 (第1版)',
-    packageInsertUrl: 'https://pins.japic.or.jp/pdf/newPINS/00060242.pdf',
+    packageInsertRevision: '2023年6月改訂 第1版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/780009_6111400D2039_1_13',
     notes: [
       DrugNote(
         '薬物動態',
@@ -88,11 +85,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '注射用0.25g/V, 0.5g/V, 1g/V, 2g/V. カプセル250mg',
     dilution: '筋注: 注射用水等に溶解. 静注: 生理食塩液またはブドウ糖注射液に溶解. 点滴静注: 輸液100-500mLに溶解し1-2時間かけて投与',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・筋注: 1回250-1000mg (力価) を1日2-4回\n'
-        '・静注: 1日1-2g (力価) を1-2回に分割\n'
-        '・点滴静注: 1日1-4g (力価) を1-2回に分割し輸液100-500mLに溶解, 1-2時間かけて投与\n'
-        '・小児: 1日100-200mg/kgを3-4回に分割 (上限400mg/kg/日)\n'
-        '・敗血症・感染性心内膜炎・化膿性髄膜炎では通常量より大量を使用',
+    dose: '1. 一般感染症 (筋注): 1回250-1000mgを1日2-4回\n2. 一般感染症 (静注): 1日1-2gを1-2回に分割. 点滴静注は1日1-4gを1-2回に分割\n3. 重症 (敗血症・感染性心内膜炎・化膿性髄膜炎): 通常量より大量を分割投与\n4. 小児: 1日100-200mg/kgを3-4回に分割 (上限1日400mg/kg)\n5. 新生児: 1日50-200mg/kgを2-4回に分割',
         doseLimit: '・小児: 1日400mg/kg (力価) まで, 3-4回に分割',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -104,6 +97,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '高度腎障害では血中濃度が持続するため投与間隔を延長する (通常6-8時間毎を12-24時間毎へ延長するなど). 血液透析で除去されるため透析後の追加投与を考慮する',
     periop: '感染症治療中は手術当日も継続する. 腸球菌性心内膜炎に対する弁手術など外科的処置時もアンピシリンを継続しつつ実施する. 注射用アンピシリンナトリウムはNa負荷となるため, 大量投与時は心不全・腎不全患者で輸液・Na量を管理する.',
     mechanism: 'PBPに結合しトランスペプチダーゼを阻害して細胞壁合成を阻害する. ペニシリンGよりグラム陰性桿菌への浸透性が高く抗菌域が広い (アミノペニシリン)',
+    packageInsertRevision: '2023年5月改訂 第2版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057343',
     notes: [
@@ -174,9 +168,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'サワシリン',
     category: DrugCategory.antimicrobial,
     spec: 'カプセル125mg・250mg, 錠250mg, 細粒10%',
-    dose: '・一般感染症: 1回250mg (力価) を1日3-4回経口投与, 年齢・症状により適宜増減\n'
-        '・小児: 1日20-40mg (力価) /kgを3-4回に分割経口投与 (上限90mg/kg/日)\n'
-        '・H.ピロリ除菌: 1回750mg (力価) を1日2回, クラリスロマイシン・PPIと3剤併用で7日間投与',
+    dose: '1. 一般感染症: 1回250mgを1日3-4回 経口\n2. 小児: 1日20-40mg/kgを3-4回に分割 経口 (上限1日90mg/kg)\n3. ピロリ除菌: 1回750mgを1日2回, CAM+PPIと3剤併用で7日間',
         doseLimit: '・小児: 1日90mg/kg (力価) まで, 3-4回に分割',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -187,6 +179,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '腎機能低下例では投与間隔を延長する. 血液透析で除去されるため透析後に追加投与を検討する',
     periop: '経口薬のため, 絶飲食となる手術当日朝は内服できないことが多い. 治療継続の必要性が高い場合は注射用アンピシリンなど静注可能な薬剤への一時的な切替を検討する. H.ピロリ除菌など短期・待機的な投与は手術予定に応じて延期可能であれば延期する. 国内に注射剤はなく緊急時の静注はできない点に注意する.',
     mechanism: 'PBPに結合しトランスペプチダーゼを阻害する. アンピシリンと同一のアミノペニシリン系だが経口吸収率が高い (バイオアベイラビリティ約74-92% 対 アンピシリン約40%)',
+    packageInsertRevision: '2025年8月改訂 第5版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059434',
     notes: [
@@ -257,10 +250,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用1.5g/V (SBT 0.5g・ABPC 1g), 静注用3g/V (SBT 1g・ABPC 2g), キット製剤あり',
     dilution: 'バイアル: 生理食塩液等に溶解. キット製剤: 隔壁を開通させ繰り返し押して完全に溶解させる',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・肺炎・肺膿瘍・腹膜炎: 1日6g (力価) を2回に分けて静脈内注射または点滴静注\n'
-        '・重症感染症: 1回3g (力価) を1日4回 (1日量12g) まで増量可\n'
-        '・膀胱炎: 1日3g (力価) を2回に分割\n'
-        '・小児: 1日60-150mg (力価) /kgを3-4回に分割',
+    dose: '1. 肺炎・肺膿瘍・腹膜炎: 1日6gを2回に分割し点滴静注\n2. 重症: 1回3gを1日4回 (1日12g) まで増量可\n3. 膀胱炎: 1日3gを2回に分割\n4. 小児: 1日60-150mg/kgを3-4回に分割',
         doseLimit: '・重症感染症: 1回3g (力価) を1日4回まで (1日量12gまで)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -271,6 +261,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '腎機能に応じて投与間隔を調節する. CLcr 90-60: 6時間毎4回, CLcr 59-30: 6時間毎4回または8時間毎3回, CLcr 29-15: 12時間毎2回, CLcr 14-5: 24時間毎1回 (添付文書の投与間隔表に基づく)',
     periop: '治療目的の投与は手術当日も継続する. スルバクタム含有製剤はアシネトバクター属感染症の治療にも用いられ, 院内感染治療で周術期をまたいで継続されることが多い. ナトリウム負荷となるため, 大量投与時は心不全・腎不全患者や厳格なNa制限が必要な患者で輸液・電解質管理に注意する.',
     mechanism: 'アンピシリンにβラクタマーゼ阻害薬スルバクタムを配合し, β-ラクタマーゼ産生菌にも抗菌力を発揮する',
+    packageInsertRevision: '2025年9月改訂 第4版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052370',
     notes: [
@@ -380,10 +371,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '配合点滴静注用バッグ4.5g (TAZ 0.5g・PIPC 4g), 静注用バイアル2.25g・4.5gもあり',
     dilution: 'バッグ製剤: 下室の日局生理食塩液に溶解液部を押して隔壁を開通させ完全に溶解. バイアル製剤: 生理食塩液等に溶解し点滴静注',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・一般感染症 (敗血症・肺炎・腹膜炎・腹腔内膿瘍・胆嚢炎・胆管炎等): 1回4.5g (力価) を1日3回点滴静注\n'
-        '・肺炎で症状・病態に応じ1日4回 (4.5g q6h) まで増量可\n'
-        '・小児: 1回112.5mg (力価) /kgを1日3回点滴静注 (1回量は成人の4.5gを超えない)\n'
-        '・必要に応じ緩徐な静脈内注射も可',
+    dose: '1. 一般感染症 (敗血症・肺炎・腹腔内感染・胆道感染): 1回4.5gを1日3回 点滴静注 (肺炎は1日4回まで)\n2. 腎盂腎炎・複雑性膀胱炎: 1回4.5gを1日2回 (1日3回まで増量可)\n3. 発熱性好中球減少症: 1回4.5gを1日4回\n4. 小児: 1回112.5mg/kgを1日3回 (1回上限4.5g), 発熱性好中球減少症は1回90mg/kgを1日4回',
         doseLimit: '・肺炎等重症例: 1回4.5g (力価) を6時間ごと, 1日4回まで (1日18gまで)\n・小児: 1回量は4.5g (力価) を超えない',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -395,6 +383,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '腎機能障害患者では投与量を減量するか投与間隔を延長する. 高度腎障害では投与間隔をさらに延長する (詳細は添付文書のCcr別投与表を参照)',
     periop: '重症感染症・腹腔内感染症の広域治療薬として手術当日も継続することが多い. ピペラシリンはベクロニウムなど非脱分極性筋弛緩薬の作用を延長したとの報告があり, 術中は筋弛緩モニタリング (TOF) に留意する. Naおよび低カリウム血症のリスクがあるため大量・長期投与時は電解質を確認する.',
     mechanism: '広域ペニシリンのピペラシリンにβラクタマーゼ阻害薬タゾバクタムを配合し, β-ラクタマーゼ産生菌にも抗菌力を発揮する',
+    packageInsertRevision: '2023年2月改訂 第2版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00065172',
     notes: [
@@ -492,10 +481,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '注射用0.5g/V, 1g/V',
     dilution: '筋注: 注射用水等に溶解. 静注: 注射用水等に溶解し緩徐に投与. 点滴静注: 輸液に溶解し投与',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・一般感染症: 1日1-2g (力価) を2回に分けて静脈内注射, 点滴静注または筋肉内注射\n'
-        '・淋菌感染症・子宮頸管炎: 1日1回1-2g (力価) を筋肉内注射または静脈内注射\n'
-        '・小児: 1日40-80mg (力価) /kgを2-4回に分けて静脈内注射または点滴静注\n'
-        '・難治性・重症感染症: 1日4g (力価) まで増量し2-4回に分割',
+    dose: '1. 一般感染症: 1日1-2gを2回に分割し静注・点滴静注・筋注\n2. 重症・難治性: 1日4gまで増量し2-4回に分割\n3. 淋菌感染症・子宮頸管炎: 1日1回1-2gを筋注または静注\n4. 小児: 1日40-80mg/kgを2-4回に分割 (重症は1日150mg/kgまで)\n5. 未熟児・新生児: 1回20mg/kgを生後3日までは1日2回, 4日以降は1日2-3回',
         doseLimit: '・難治性・重症感染症: 1日4g (力価) まで, 2-4回に分割',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -506,6 +492,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '腎機能障害患者では血中濃度が持続し半減期が延長するため, 投与量を減じるか投与間隔をあける. Ccr低下に応じた減量が必要 (詳細は添付文書を参照)',
     periop: '側鎖構造がペニシリン系・セフェム系の多くと共通しないため交差アレルギーが少なく, ペニシリンアレルギーの既往がある患者で緑膿菌を含むグラム陰性桿菌カバーが必要な周術期・術後感染症治療に選択されることがある. ただしセフタジジムとはR1側鎖構造が同一のため交差反応の報告があり, セフタジジムアレルギーの既往がある患者への投与は避ける. 感染症治療中は手術当日も継続する.',
     mechanism: 'モノバクタム系 (単環β-ラクタム) 薬. グラム陰性菌のPBP3に選択的に結合し細胞壁合成を阻害する',
+    packageInsertRevision: '2026年2月改訂 第3版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00003050',
     notes: [
@@ -579,9 +566,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '点滴用バイアル0.25g/V, 0.5g/V, キット0.5g',
     dilution: '100mL以上の日局生理食塩液等に溶解し30分以上かけて点滴静注. キット製剤は隔壁を開通させ振盪して溶解',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・一般感染症 (化膿性髄膜炎を除く): 1日0.5-1g (力価) を2-3回に分割し30分以上かけ点滴静注. 重症・難治性感染症では1回1gを上限に1日3gまで増量可\n'
-        '・化膿性髄膜炎: 1日6g (力価) を3回に分割 (1回2g) し30分以上かけ点滴静注\n'
-        '・小児 (化膿性髄膜炎): 1日120mg (力価) /kg (成人量6gを超えない)',
+    dose: '1. 一般感染症: 1日0.5-1gを2-3回に分割し30分以上かけて点滴静注\n2. 重症・難治性: 1回1gを上限に1日3gまで増量可\n3. 化膿性髄膜炎: 1日6gを3回に分割 (1回2g)\n4. 発熱性好中球減少症: 1日3gを3回に分割\n5. 小児: 一般感染症は1日30-60mg/kgを3回に分割 (重症は1日120mg/kgまで), 髄膜炎・発熱性好中球減少症は1日120mg/kgを3回に分割',
         doseLimit: '・一般感染症 (化膿性髄膜炎を除く): 1回1gを上限に1日3gまで, 30分以上かけて点滴静注\n・化膿性髄膜炎: 1日6g (1回2g) を3回に分割, 30分以上かけて点滴静注\n・小児 (化膿性髄膜炎): 1日120mg/kgまで (成人量6gを超えない)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -592,6 +577,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: 'Ccr 26-50mL/min: 通常量を12時間毎. Ccr 10-25mL/min: 半量を12時間毎. Ccr 10mL/min未満: 半量を24時間毎 (添付文書の腎機能別投与表に基づく)',
     periop: '重症感染症・院内感染に対する広域治療薬として手術当日も継続する. バルプロ酸ナトリウム投与中の患者には併用禁忌であり, てんかん既往患者やバルプロ酸内服中の患者では周術期の痙攣誘発を避けるため他系統の抗菌薬への変更, またはバルプロ酸をレベチラセタム等へ切替えた上で血中濃度をモニタリングする. 腎機能に応じた用量調整を要する.',
     mechanism: 'カルバペネム系β-ラクタム. PBPに結合し細胞壁合成を阻害する. β-ラクタマーゼへの安定性が高く抗菌域が広い',
+    packageInsertRevision: '2026年4月改訂 第4版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054716',
     notes: [
@@ -675,7 +661,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '点滴静注用0.25g/V, 0.5g/V, キット0.5g, 筋注用0.5g/V',
     dilution: '生理食塩液100mLでよく振盪して溶解 (乳酸塩含有輸液は配合不可). 溶解後は速やかに使用する',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・一般感染症: 1日0.5-1.0g (力価) を2-3回に分割し30分以上かけ点滴静脈内注射\n・重症感染症: 1日2gまで増量可',
+    dose: '1. 一般感染症: 1日0.5-1gを2-3回に分割し30分以上かけて点滴静注\n2. 重症・難治性: 1日2gまで増量可\n3. 小児: 1日30-80mg/kgを3-4回に分割 (重症は1日100mg/kgまで)',
     doseLimit: '・重症感染症: 1日2g (力価) まで, 2-3回に分割し30分以上かけて点滴静注',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -686,6 +672,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: 'Ccr 70-50mL/min: 0.5gを12時間毎. Ccr 50-30mL/min: 0.5-0.25gを12-24時間毎. Ccr 10mL/min未満では慎重投与とし少量からの検討が必要 (添付文書の腎機能別投与表に基づく)',
     periop: '重症感染症の広域治療薬として手術当日も継続する. カルバペネム系の中でも中枢神経系副作用 (痙攣) の報告が最も多く, てんかん既往・腎機能低下患者・高齢者では特に注意し, 可能であれば他のカルバペネムやβラクタム系への変更を検討する. バルプロ酸ナトリウム投与中の患者には併用禁忌であり, 抗てんかん薬の変更を要する.',
     mechanism: 'カルバペネム系β-ラクタム (イミペネム). 腎デヒドロペプチダーゼIによる分解を防ぐためシラスタチン (阻害薬) を配合し有効血中濃度を維持する',
+    packageInsertRevision: '2026年2月改訂 第4版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00068020',
     notes: [
@@ -759,9 +746,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '点滴静注用0.25g/V, 0.5g/V, キット0.25g',
     dilution: '生理食塩液等100mL程度に溶解し30分以上かけて点滴静注',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・一般感染症: 1回0.25g (力価) を1日2-3回, 30分以上かけて点滴静注\n'
-        '・重症・難治性感染症: 1回0.5gを1日3回とし, さらに増量を要する場合は1回1.0g, 1日量3.0gまで\n'
-        '・小児: 1回20mg (力価) /kgを1日3回, 重症例は1回40mg/kgまで (1回上限1.0g)',
+    dose: '1. 一般感染症: 1回0.25gを1日2-3回, 30分以上かけて点滴静注\n2. 重症・難治性: 1回0.5gを1日3回, さらに増量時は1回1g・1日3gまで\n3. 小児: 1回20mg/kgを1日3回, 重症は1回40mg/kgまで (1回上限1g)',
         doseLimit: '・重症・難治性感染症: 1回1.0gまで, 1日量3.0gまで, 30分以上かけて点滴静注\n・小児: 1回40mg/kgまで (1回上限1.0g)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -772,6 +757,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '腎機能障害患者では投与量・投与間隔の調節が必要 (添付文書の腎機能別投与表に基づく)',
     periop: '重症感染症の広域治療薬として手術当日も継続する. バルプロ酸ナトリウム投与中の患者には併用禁忌であり, てんかん既往患者では周術期の痙攣誘発を避けるため抗てんかん薬の変更を検討する. 腎機能に応じた用量調整を要する.',
     mechanism: 'カルバペネム系β-ラクタム. PBPに結合し細胞壁合成を阻害する',
+    packageInsertRevision: '2020年12月改訂 第1版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059816',
     notes: [
@@ -843,7 +829,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '点滴用0.3g/V, バッグ製剤0.3gあり',
     dilution: '日局生理食塩液100mLに溶解し30-60分かけて点滴静注',
     concentration: '用時溶解のため濃度は希釈量により可変',
-    dose: '・成人: 1日0.6g (力価) を2回に分割し30-60分かけて点滴静脈内注射\n・年齢, 症状により適宜増減するが投与量の上限は1日1.2g (力価)',
+    dose: '1. 一般感染症: 1日0.6gを2回に分割し30-60分かけて点滴静注\n2. 増量時: 1日1.2gまで (上限)',
     doseLimit: '・成人: 投与量の上限は1日1.2g (力価), 2回に分割し30-60分かけて点滴静注',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -854,6 +840,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '腎機能障害患者では投与間隔の延長等の調節を考慮する (添付文書の記載に基づく)',
     periop: '重症感染症の広域治療薬として手術当日も継続する. バルプロ酸ナトリウム投与中の患者には併用禁忌であり, てんかん既往患者では周術期の痙攣誘発を避けるため抗てんかん薬の変更を検討する. 1日総量が他のカルバペネムより少なく設定されている点に留意する.',
     mechanism: 'カルバペネム系β-ラクタム. PBPに結合し細胞壁合成を阻害する',
+    packageInsertRevision: '2023年6月改訂 第1版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048596',
     notes: [
@@ -925,10 +912,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '注射用0.25g・0.5g・1g・2g, 点滴用キット1g・2g, 筋注用0.25g・0.5g',
     dilution: '1回量(0.25-2g)を注射用水・生理食塩液・ブドウ糖注射液 約2-3.5mLで溶解し, 静注または点滴静注用にさらに希釈. 筋注用は添付のリドカイン注射液で溶解する.',
     concentration: '力価表示. 規格は0.25g/0.5g/1g/2g(注射用・点滴用キット), 筋注用0.25g/0.5g.',
-    dose: '・成人: 通常1日1g(力価)を2回に分けて点滴静注または静注\n'
-        '・効果不十分時: 成人1日1.5-3g(力価)を3回に分割投与\n'
-        '・重症時: 成人1日5g(力価)まで分割投与可\n'
-        '・小児: 1日20-40mg/kg(力価)を2-4回に分割',
+    dose: '1. 一般感染症: 1日1gを2回に分割し静注または点滴静注\n2. 効果不十分時: 1日1.5-3gを3回に分割\n3. 重症: 1日5gまで分割投与\n4. 小児: 1日20-40mg/kgを2回に分割 (効果不十分時は1日50mg/kgを3回, 重症は1日100mg/kgまで)\n5. 術前予防投与 (添文外): 執刀前60分以内に1-2g静注, 以後3-4時間毎に追加',
         doseLimit: '・重症感染症: 1日5g (力価) まで, 分割投与',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -946,7 +930,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '周術期予防投与の代表薬. 執刀前60分以内の投与で皮膚切開時に十分な組織内濃度を得る. 半減期が短いため長時間手術・大量出血時は術中の追加投与を忘れない. 術後は漫然と継続せず24時間以内に終了する(投与期間を延長してもSSI予防効果は上がらず耐性菌リスクのみ増す). MSSAカバー目的の薬であり, 術前MRSA保菌が判明していればバンコマイシン等の併用・変更を検討する. 麻酔導入前のアレルギー歴確認は必須のチェック項目.',
     mechanism: '細菌のペニシリン結合蛋白(PBP)に結合し, 細胞壁ペプチドグリカンの架橋形成(トランスペプチダーゼ反応)を阻害して殺菌的に作用する第一世代セフェム系抗菌薬.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2023年8月改訂(第2版)',
+    packageInsertRevision: '2026年9月改訂 第3版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051899',
     notes: [
       DrugNote(
@@ -1077,9 +1061,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: 'カプセル250mg, 顆粒500mg, ドライシロップ小児用50%, 細粒等',
     dilution: '内服薬のため希釈操作は不要.',
     concentration: '内服薬のため濃度設定なし(力価表示のカプセル・顆粒).',
-    dose: '・成人・体重20kg以上の小児: 1回250mg(力価)を6時間ごと(1日4回)経口投与\n'
-        '・重症, 感受性がやや低い場合: 1回500mg(力価)を6時間ごと\n'
-        '・年齢, 症状により適宜増減',
+    dose: '1. 一般感染症 (成人・体重20kg以上の小児): 1回250mgを6時間毎 (1日4回) 経口\n2. 重症・分離菌の感受性が比較的低い例: 1回500mgを6時間毎',
         doseLimit: '・1回500mg (力価) まで, 6時間ごとに1日4回まで',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -1092,7 +1074,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '国内に注射剤がなく周術期の静脈内投与には使用できない. 手術当日朝の内服可否は絶食指示・誤嚥リスクを踏まえて個別に判断する. 術後感染症治療を点滴薬(セファゾリン等)から内服へ切り替える際の選択肢の一つとして, 経口摂取再開後に用いられる.',
     mechanism: 'PBPに結合し細胞壁ペプチドグリカンの架橋形成を阻害する第一世代セフェム系の経口抗菌薬.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2023年4月改訂(第1版)',
+    packageInsertRevision: '2023年4月改訂 第1版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052950',
     notes: [
       DrugNote(
@@ -1161,9 +1143,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用0.25g・0.5g・1g, 静注用1gバッグ(生食キット)',
     dilution: '1回量(0.5-2g)を生理食塩液等に溶解し静注または点滴静注. 点滴静注用バッグ製剤は生理食塩液と一体化したキットで, 隔壁を開通させて溶解後そのまま投与する.',
     concentration: '力価表示. バイアル0.25g/0.5g/1g, 点滴静注用バッグ1g(生食キット).',
-    dose: '・成人: 通常1日0.5-2g(力価)を2-4回に分けて静脈内注射\n'
-        '・敗血症等重症例: 成人1日4g(力価)まで増量\n'
-        '・小児: 1日40-80mg/kg(力価)を3-4回に分割, 重症例は160mg/kg(力価)まで',
+    dose: '1. 一般感染症: 1日0.5-2gを2-4回に分割し静注\n2. 敗血症: 1日4gまで増量可\n3. 小児: 1日40-80mg/kgを3-4回に分割 (重症・敗血症・化膿性髄膜炎は1日160mg/kgまで)',
         doseLimit: '・重症感染症: 1日4g (力価) まで\n・小児重症例: 1日160mg/kg (力価) まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1176,7 +1156,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: 'セファゾリンと並び周術期予防投与に用いられうる第二世代セフェム. グラム陰性菌カバーはやや広い一方でMSSAへの活性はCEZにやや劣るため, 通常の清潔手術での第一選択はCEZであり, CTMは主に代替・供給調整時の選択肢. 半減期が短いため長時間手術では術中の再投与間隔に留意する.',
     mechanism: 'PBPに結合し細胞壁合成を阻害する第二世代セフェム系抗菌薬. 第一世代よりグラム陰性桿菌への活性が拡大している.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年6月改訂(第2版)',
+    packageInsertRevision: '2026年11月改訂 第4版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00056944',
     notes: [
       DrugNote(
@@ -1268,9 +1248,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用0.25g・0.5g・1g・2g, 筋注用0.5g',
     dilution: '1g(力価)あたり日局注射用水・生理食塩液・ブドウ糖注射液10mLで溶解する. 点滴時は注射用水を単独で用いると等張にならないため使用しない.',
     concentration: '力価表示. 規格0.25g/0.5g/1g/2g.',
-    dose: '・成人: 通常1日1-2g(力価)を2回に分けて静脈内注射または点滴静注\n'
-        '・重症・難治性感染症: 成人1日4g(力価)まで増量\n'
-        '・小児: 1日25-100mg/kg(力価)を2-4回に分割',
+    dose: '1. 一般感染症: 1日1-2gを2回に分割し静注または点滴静注\n2. 重症・難治性: 1日4gまで増量し2-4回に分割\n3. 小児: 1日25-100mg/kgを2-4回に分割 (重症は1日150mg/kgまで)\n4. 術前予防投与 (添文外): 消化器・婦人科手術で執刀前に1g静注, 以後3時間毎に追加',
         doseLimit: '・重症・難治性感染症: 1日4g (力価) まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1283,7 +1261,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '3位側鎖にN-メチルチオテトラゾール(MTT)基を持ち, 投与中から投与後少なくとも1週間の飲酒でジスルフィラム様反応(顔面紅潮, 動悸, めまい, 頭痛, 嘔気等)を起こしうるため, 周術期は本人・家族に飲酒回避を説明する. MTT基は肝でのビタミンK依存性凝固因子合成を阻害し, ビタミンK欠乏・低プロトロンビン血症による出血傾向を来すことがあり, 高齢・腎障害・低栄養例や長期投与では特に注意し, 必要に応じビタミンK補充を検討する. 大腸手術等, 嫌気性菌カバーを要する消化管手術の予防投与で選択されることが多い.',
     mechanism: 'セファマイシン系(7α-メトキシ基を持つ広義のセフェム系)抗菌薬. PBPに結合し細胞壁合成を阻害する. 7α-メトキシ基によりグラム陰性菌の産生するβ-ラクタマーゼ(ESBLを含む)に対して安定である.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2022年10月改訂(第1版)',
+    packageInsertRevision: '2022年10月改訂 第1版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00067982',
     notes: [
       DrugNote(
@@ -1370,10 +1348,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用0.5g・1g, キット静注用1g',
     dilution: '1瓶(0.5g/1g)に日局注射用水・5%ブドウ糖注射液・生理食塩液4mL以上を加えて溶解する. 点滴時は注射用水を単独で用いない.',
     concentration: '力価表示. 規格0.5g/1g(静注用), 1g(キット静注用, 生食付).',
-    dose: '・成人: 通常1日1-2g(力価)を2回に分割し静脈内注射または点滴静注\n'
-        '・重症・難治性感染症: 成人1日4g(力価)まで増量, 2-4回に分割\n'
-        '・小児: 1日60-80mg/kg(力価)を3-4回に分割\n'
-        '・未熟児・新生児: 1回20mg/kgを日齢により1日2-4回',
+    dose: '1. 一般感染症: 1日1-2gを2回に分割し静注または点滴静注\n2. 重症・難治性: 1日4gまで増量し2-4回に分割\n3. 小児: 1日60-80mg/kgを3-4回に分割 (重症は1日150mg/kgまで)\n4. 未熟児・新生児: 1回20mg/kgを生後3日までは1日2-3回, 4日以降は1日3-4回\n5. 術前予防投与 (添文外): 肝胆道・消化器手術で執刀前に1g静注, 以後3時間毎に追加',
         doseLimit: '・重症・難治性感染症: 1日4g (力価) まで, 2-4回に分割',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1386,7 +1361,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: 'セフメタゾンと同じ嫌気性菌カバー目的で消化器外科・婦人科手術の周術期予防投与に用いられることがある. MTT基を持たずジスルフィラム様反応のリスクは低いとされるが, 腸内細菌叢抑制によるビタミンK欠乏には注意する. 半減期が短い(約40-70分)ため長時間手術では術中の再投与間隔に留意する.',
     mechanism: 'オキサセフェム系(セフェム骨格の1位硫黄が酸素に置換された構造)抗菌薬. PBPに結合し細胞壁合成を阻害する. β-ラクタマーゼに対する安定性が高い.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2022年1月改訂(第1版)',
+    packageInsertRevision: '2022年1月改訂 第1版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047379',
     notes: [
       DrugNote(
@@ -1462,9 +1437,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用0.5g・1g, 点滴静注用1gバッグ',
     dilution: '1回量(0.5-2g)を注射用水・生理食塩液・ブドウ糖注射液に溶解して緩徐に静注, または点滴静注用に希釈する. カルシウムを含有する注射剤・輸液とは同一ルートはもちろん, 異なるルート・時間帯であっても新生児では併用しない.',
     concentration: '力価表示. 規格0.5g/1g(静注用), 1g(点滴静注用バッグ).',
-    dose: '・成人: 通常1日1-2g(力価)を1回または2回に分けて静脈内注射または点滴静注\n'
-        '・重症・難治性感染症: 適宜増量(髄膜炎等では1日4gまで)\n'
-        '・小児: 1日20-60mg/kg(力価), 重症時120mg/kg(力価)まで',
+    dose: '1. 一般感染症: 1日1-2gを1-2回に分割し静注または点滴静注\n2. 重症・難治性: 1日4gまで増量し2回に分割\n3. 淋菌感染症 (咽頭・喉頭炎, 尿道炎, 子宮頸管炎, 直腸炎): 1gを単回投与\n4. 小児: 1日20-60mg/kgを1-2回に分割 (重症は1日120mg/kgまで)\n5. 高度腎障害で血中濃度を頻回測定できない場合: 1日1gを超えない',
         doseLimit: '・髄膜炎等重症感染症: 1日4g (力価) まで\n・高度腎機能障害 (血中濃度モニタリング不能時): 1日1gを超えない\n・小児重症時: 1日120mg/kg (力価) まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1477,7 +1450,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '腎機能調節がほぼ不要で1日1回投与で周術期の血中濃度管理がしやすい一方, カルシウム含有輸液(乳酸リンゲル液, カルチコール, 高カロリー輸液の一部等)とは配合・同時投与を避ける必要があり, 周術期に多用する輸液ラインの選択に注意する. 胆汁排泄型のため胆石・胆嚢内沈殿物(偽胆石)を形成することがあり, 上腹部症状が出た場合は本剤投与中の胆道系合併症として鑑別に挙げる. 腎機能調節が不要な点から, 通常の清潔手術予防投与よりも術後感染症治療で選択される場面が多い.',
     mechanism: '第三世代セフェム系. PBPに結合し細胞壁合成を阻害する. 血中半減期が長く1日1回投与が可能で, 尿と胆汁の二経路から排泄される.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年6月改訂(第2版)',
+    packageInsertRevision: '2026年6月改訂 第2版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049429',
     notes: [
       DrugNote(
@@ -1589,10 +1562,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '注射用0.5g・1g',
     dilution: '静脈内注射: 注射用水・生理食塩液・ブドウ糖注射液に溶解し緩徐に注射する. 筋肉内注射: 0.5%リドカイン注射液に溶解する.',
     concentration: '力価表示. 規格0.5g/1g.',
-    dose: '・成人: 通常1日1-2g(力価)を2回に分けて静脈内または筋肉内注射\n'
-        '・重症・難治性感染症: 成人1日4g(力価)まで増量, 2-4回に分割\n'
-        '・小児: 1日50-100mg/kg(力価)を3-4回に分割\n'
-        '・小児化膿性髄膜炎: 1日300mg/kg(力価)まで',
+    dose: '1. 一般感染症: 1日1-2gを2回に分割し静注または筋注\n2. 重症・難治性: 1日4gまで増量し2-4回に分割\n3. 小児: 1日50-100mg/kgを3-4回に分割 (重症は1日150mg/kgまで)\n4. 小児の化膿性髄膜炎: 1日300mg/kgまで',
         doseLimit: '・重症・難治性感染症: 1日4g (力価) まで, 2-4回に分割\n・小児化膿性髄膜炎: 1日300mg/kg (力価) まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1604,8 +1574,9 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '主に腎排泄. 腎機能障害患者では減量または投与間隔の延長を考慮する.',
     periop: 'セフトリアキソンと異なりカルシウム含有輸液との配合禁忌がなく, ビリルビン置換による核黄疸リスクも低いため, 新生児・未熟児の周術期感染症治療で使用しやすい. 腎排泄型のため腎機能に応じた調節が必要な点は周術期の輸液・尿量管理と合わせて確認する.',
     mechanism: 'PBPに結合し細胞壁合成を阻害する第三世代セフェム系抗菌薬. グラム陰性菌への活性拡大と中枢神経系への移行性を併せ持つ.',
+    packageInsertRevision: '2025年6月改訂 第2版',
     packageInsertReviewed: true,
-    packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med_product?id=00052381-002',
+    packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052381',
     notes: [
       DrugNote(
         '一般的性質',
@@ -1683,7 +1654,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: 'カプセル50mg・100mg, 細粒小児用10%',
     dilution: '内服薬のため希釈操作は不要.',
     concentration: '内服薬のため濃度設定なし(力価表示のカプセル・細粒).',
-    dose: '・成人: 通常1回100mg(力価)を1日3回経口投与\n・小児: 1日9-18mg/kg(力価)を3回に分割経口投与\n・年齢, 症状により適宜増減',
+    dose: '1. 一般感染症: 1回100mgを1日3回 経口\n2. 血液透析患者: 1日1回100mgが望ましい\n3. 小児 (細粒小児用10%): 1日9-18mg/kgを3回に分割 経口',
     forms: DrugFormAvailability(
       hasInjection: false,
       hasOral: true,
@@ -1695,8 +1666,8 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '国内に注射剤はなく周術期の静脈内投与には使用できない. 鉄剤・制酸剤(アルミニウム・マグネシウム含有)と同時服用すると吸収が著しく低下するため, 周術期に併用薬(鉄剤, 制酸剤)がある場合は服用間隔をあける. 手術当日朝の内服可否は絶食指示に従い判断する.',
     mechanism: 'PBPに結合し細胞壁合成を阻害する第三世代セフェム系の経口抗菌薬.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年1月改訂(第2版)',
-    packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052668',
+    packageInsertRevision: '2026年10月改訂 第3版',
+    packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00004393',
     notes: [
       DrugNote(
         '薬物動態・相互作用',
@@ -1757,10 +1728,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用0.5g・1g',
     dilution: '0.5gは注射用水・生理食塩液・5%ブドウ糖注射液約3mLで溶解し10mLに希釈, 1gは約5mLで溶解し20mLに希釈する. 調製後は室温6時間, 冷蔵72時間以内に使用する.',
     concentration: '力価表示. 規格0.5g/1g.',
-    dose: '・成人: 通常1日1-2g(力価)を2回に分けて静脈内注射\n'
-        '・重症・難治性感染症: 成人1日4g(力価)まで増量, 2-4回に分割\n'
-        '・小児: 1日40-100mg/kg(力価)を2-4回に分割, 重症時150mg/kg(力価)まで\n'
-        '・未熟児・新生児: 1回20mg/kgを日齢により1日2-4回',
+    dose: '1. 一般感染症: 1日1-2gを2回に分割し静注\n2. 重症・難治性: 1日4gまで増量し2-4回に分割\n3. 小児: 1日40-100mg/kgを2-4回に分割 (重症は1日150mg/kgまで)\n4. 未熟児・新生児: 1回20mg/kgを生後3日までは1日2-3回, 4日以降は1日3-4回',
         doseLimit: '・重症・難治性感染症: 1日4g (力価) まで, 2-4回に分割\n・小児重症例: 1日150mg/kg (力価) まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1773,7 +1741,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '抗緑膿菌活性を要する腹腔内感染症合併例や, 免疫抑制状態(好中球減少)での周術期感染症治療に用いられる. 通常の清潔手術の予防投与としては用いない(スペクトラムが広すぎ耐性菌誘導のリスクがあるため). 腎機能に応じた用量調節が必須であり, 周術期の腎機能変動(出血・脱水・造影剤使用)を踏まえて用量を再評価する.',
     mechanism: 'PBPに結合し細胞壁合成を阻害する第三世代セフェム系抗菌薬. 緑膿菌を含む抗菌スペクトラムの広さが特徴.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2023年11月改訂(第1版)',
+    packageInsertRevision: '2023年11月改訂 第1版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060175',
     notes: [
       DrugNote(
@@ -1848,9 +1816,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用0.5g・1g',
     dilution: '注射用水・生理食塩液・ブドウ糖注射液に溶解し緩徐に注射, または糖液・電解質液・アミノ酸製剤などの補液に加え30分-1時間かけて点滴静注する.',
     concentration: '力価表示. 規格0.5g/1g.',
-    dose: '・成人: 通常1日1-2g(力価)を2回に分けて静脈内注射または点滴静注\n'
-        '・重症・難治性感染症: 成人1日4g(力価)まで増量, 2回に分割\n'
-        '・発熱性好中球減少症: 1日4g(力価)を2回に分割し静脈内注射または点滴静注',
+    dose: '1. 一般感染症: 1日1-2gを2回に分割し静注または点滴静注\n2. 重症・難治性: 1日4gまで増量し分割投与\n3. 発熱性好中球減少症: 1日4gを2回に分割',
         doseLimit: '・重症感染症・発熱性好中球減少症: 1日4g (力価) まで, 2回に分割',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1863,7 +1829,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '重症敗血症・発熱性好中球減少症の周術期併存感染症治療で使用されうる広域薬. 腎機能低下例(急性腎障害を含む)への減量不足はセフェピム脳症(意識障害, 痙攣)を招くため, 周術期の腎機能変動(出血, 脱水, 造影剤使用等)を踏まえてこまめに用量を見直す. 通常の清潔手術の予防投与としては用いない.',
     mechanism: 'PBPに結合し細胞壁合成を阻害する第四世代セフェム系抗菌薬. 双性イオン構造によりグラム陰性菌外膜の透過性が高く, AmpC型β-ラクタマーゼにも比較的安定である.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2024年3月改訂(第1版)',
+    packageInsertRevision: '2024年3月改訂 第1版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00058732',
     notes: [
       DrugNote(
@@ -1930,9 +1896,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '静注用0.5g・1g, 静注用1gバッグG(5%ブドウ糖付)・バッグS(生理食塩液付)',
     dilution: '0.5gは通常10mLに, 1gは通常20mLに希釈して静注する. 点滴時は注射用水を単独で用いない.',
     concentration: '力価表示. 規格0.5g/1g, 点滴静注用1gバッグ(生食/ブドウ糖キット).',
-    dose: '・成人: 通常1日1-2g(力価)を2回に分けて静脈内注射または点滴静脈内注射\n'
-        '・重症・難治性感染症: 成人1日4g(力価)まで増量, 2-4回に分割\n'
-        '・小児: 1日40-80mg/kg(力価)を3-4回に分割',
+    dose: '1. 一般感染症: 1日1-2gを2回に分割し静注または点滴静注\n2. 重症・難治性: 1日4gまで増量し2-4回に分割\n3. 小児: 1日40-80mg/kgを3-4回に分割 (重症は1日160mg/kg, 化膿性髄膜炎は1日200mg/kgまで. 成人1日4gを超えない)\n4. 低出生体重児・新生児: 1回20mg/kg, 日齢0は1日1-2回, 日齢1-7は1日2-3回, 日齢8以降は1日3-4回 (重症は1回40mg/kgまで)',
         doseLimit: '・重症・難治性感染症: 1日4g (力価) まで, 2-4回に分割\n・投与期間: 原則14日以内',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -1945,7 +1909,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: 'セフェピムと同様, 緑膿菌カバーを要する重症周術期感染症(発熱性好中球減少症, 院内肺炎等)の経験的治療に用いられる広域第四世代セフェム. 通常の清潔手術の予防投与には用いない. 腎機能障害患者での減量不足は中枢神経系副作用(意識障害, 痙攣)のリスクとなるため, 周術期の腎機能変動を踏まえて用量を再評価する. 血液毒性(顆粒球減少, 血小板減少)の報告があり長期投与時は血算を確認する.',
     mechanism: 'PBPに結合し細胞壁合成を阻害する第四世代セフェム系抗菌薬. セフェピムと同様に双性イオン構造を持ちグラム陰性菌への浸透性が高い.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年1月改訂(第4版)',
+    packageInsertRevision: '2026年1月改訂 第4版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071694',
     notes: [
       DrugNote(
@@ -2014,12 +1978,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '点滴静注用0.5g/1gバイアル, 経口散0.5g/1g',
     dilution: '0.5gバイアルに注射用水, 生理食塩液または5%ブドウ糖注射液10mLを加えて溶解し, さらに100mL以上の輸液で希釈する (1gの場合は200mL以上が目安). 調製後は速やかに使用する.',
     concentration: '投与時濃度は5mg/mL以下が目安 (高濃度・急速投与はred man症候群の誘因となる)',
-    dose: '・成人 (注射, 敗血症/感染性心内膜炎/肺炎等): 1日2g (力価) を0.5g×6時間毎または1g×12時間毎に分割し, 60分以上かけて点滴静注\n'
-        '・高齢者 (注射): 0.5g×12時間毎または1g×24時間毎を目安に腎機能に応じ調整\n'
-        '・小児/乳児 (注射): 1日40mg (力価) /kgを2~4回に分割し点滴静注\n'
-        '・新生児 (注射): 1回10~15mg (力価) /kg, 生後1週までは12時間毎, 生後1ヵ月までは8時間毎\n'
-        '・感染性腸炎/CDI (経口散): 成人1回0.125~0.5g (力価) を1日4回経口投与 (通常0.5g/日で開始し重症度に応じ増減)\n'
-        '・実臨床では上記を初期投与量とし, TDMに基づき個別に調整することが強く推奨される',
+    dose: '1. 一般感染症 (敗血症・感染性心内膜炎・肺炎等): 1日2gを0.5g 6時間毎または1g 12時間毎に分割し60分以上かけて点滴静注\n2. 高齢者: 0.5gを12時間毎または1gを24時間毎\n3. 小児・乳児: 1日40mg/kgを2-4回に分割し点滴静注\n4. 新生児: 1回10-15mg/kg, 生後1週までは12時間毎, 生後1ヵ月までは8時間毎\n5. 感染性腸炎・偽膜性大腸炎 (経口散): 1回0.125-0.5gを1日4回 経口',
         doseLimit: '・投与速度: 60分以上かけて点滴静注 (10mg/分を超えない目安, 急速投与でred man症候群)\n・経口 (CDI): 1回0.125~0.5g (力価) を1日4回まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2032,7 +1991,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '手術当日も原則継続する. MRSA保菌患者等でVCMを術前予防投与として用いる場合は執刀開始120分前を目安に投与を開始し, 60分以上かけて投与を終え皮膚切開時に組織内濃度がピークとなるよう逆算する (他の予防抗菌薬より早めに開始が必要). 麻酔導入前後の急速投与はred man症候群 (ヒスタミン遊離による顔面/頸部/体幹の紅斑, 掻痒, 低血圧) を誘発しやすく, 全身麻酔中は症状が仮面化されアナフィラキシーとの鑑別が困難になるため, 必ず規定の投与時間を守る. NSAIDs, 利尿薬, ヨード造影剤等腎毒性のある薬剤の周術期使用時は腎機能への影響に注意する.',
     mechanism: '細菌細胞壁ペプチドグリカン前駆体末端のD-Ala-D-Alaに結合し, トランスペプチダーゼによる架橋形成を阻害してグラム陽性菌の細胞壁合成を阻害する (殺菌的, 時間依存性かつAUC/MIC依存性).',
     packageInsertReviewed: true,
-    packageInsertRevision: '先発・後発品により改訂時期が異なる (製品数が多い). 使用時は必ず最新の電子添文 (PMDA医薬品医療機器情報提供ホームページ) を確認すること.',
+    packageInsertRevision: '2025年11月改訂 第2版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00057054',
     notes: [
       DrugNote(
@@ -2191,9 +2150,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: '注射用200mg/バイアル (400mgもあり)',
     dilution: '1バイアル (200mg) に注射用水または生理食塩液約5mLを加え, 泡立てないよう静かに溶解する (泡立つと力価が低下するため注意). その後100mL以上の生理食塩液等で希釈する.',
     concentration: '溶解液は概ね20mg/mL以下となるよう調製し, さらに100mL以上の輸液で希釈して30分以上かけて投与する',
-    dose: '・成人: 初日400mg (力価) または800mg (力価, 重症・敗血症例) を2回に分けて投与し, 以後1日1回200mg (力価) または400mg (力価) を30分以上かけて点滴静注\n'
-        '・小児: 10mg (力価) /kgを12時間毎に3回 (初日負荷投与), 以後6~10mg (力価) /kg (重症例では10mg (力価) /kg) を24時間毎に30分以上かけて点滴静注\n'
-        '・初期の負荷投与を省略すると有効血中濃度到達が遅れるため, 重症感染症では必ず負荷投与を行う',
+    dose: '1. 一般感染症: 初日400mgを2回に分割, 以後1日1回200mgを30分以上かけて点滴静注\n2. 敗血症・重症: 初日800mgを2回に分割, 以後1日1回400mg\n3. 小児: 10mg/kgを12時間毎に3回 (負荷), 以後24時間毎に6-10mg/kg (敗血症等の重症は10mg/kg)\n4. 低出生体重児・新生児: 初回16mg/kg, 以後24時間毎に8mg/kg',
         doseLimit: '・初日 (負荷投与): 800mg (力価) まで, 2回に分けて投与 (敗血症等重症例)\n・維持量: 1日1回400mg (力価) まで\n・投与速度: 30分以上かけて点滴静注 (急速投与不可)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2205,7 +2162,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '手術当日も通常継続する. VCMと異なり投与時間は30分以上でよく, red man症候群の頻度も低いため周術期の予防投与としても使いやすい. 腎機能に応じた維持量調整とTDMが重要であり, 周術期に急性腎障害 (出血, 造影剤, 低血圧等) が生じた場合は速やかに用量を再評価する.',
     mechanism: 'バンコマイシンと同様に細胞壁ペプチドグリカン前駆体のD-Ala-D-Alaに結合し, トランスペプチダーゼによる架橋形成を阻害して細胞壁合成を阻害する (殺菌的). 半減期が長く蛋白結合率が高いのが特徴.',
     packageInsertReviewed: true,
-    packageInsertRevision: '先発品 (タゴシッド) ・後発品により改訂時期が異なる. 使用時は必ず最新の電子添文を確認すること.',
+    packageInsertRevision: '2023年5月改訂 第2版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00052365',
     notes: [
       DrugNote(
@@ -2308,10 +2265,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'ザイボックス',
     category: DrugCategory.antimicrobial,
     spec: '注射液600mg (300mL/バッグ), 錠600mg',
-    dose: '・成人・12歳以上小児: 1日1200mgを2回に分け, 1回600mgを12時間毎に30分~2時間かけて点滴静注または経口投与\n'
-        '・12歳未満小児: 1回10mg/kgを8時間毎 (1回600mgを超えない)\n'
-        '・投与期間は原則28日を超えない (28日超の安全性・有効性は確立していない)\n'
-        '・腎機能・肝機能による用量調整は基本的に不要 (代謝物の蓄積は透析患者等で考慮)',
+    dose: '1. MRSA・VRE感染症 (成人・12歳以上の小児): 1回600mgを12時間毎に30分-2時間かけて点滴静注または経口\n2. 12歳未満の小児: 1回10mg/kgを8時間毎 (1回600mgを超えない)',
         doseLimit: '・1回600mgを12時間以上あけて1日2回まで, 1日1200mgまで\n・投与期間は原則28日を超えない (28日超で視神経障害のリスク)\n・小児 (12歳未満): 1回600mgを超えない',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2323,7 +2277,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '手術当日も基本的に継続する. 周術期に併用しやすいオピオイド (フェンタニル, ペチジン, トラマドール) やセロトニン作動性制吐薬 (オンダンセトロン等) はセロトニン症候群のリスクを高めるため, LZD投与中の患者では薬剤選択 (特にペチジンやトラマドールの反復使用) に注意し, 錯乱・振戦・高体温等の徴候があれば速やかに中止する. MAO阻害様作用により昇圧薬 (アドレナリン, ノルアドレナリン等) への反応が増強される可能性があるため, 周術期の血圧管理では少量から漸増する.',
     mechanism: '細菌リボソーム50Sサブユニットの23S rRNA (開始因子複合体形成部位) に結合し, mRNA翻訳の開始段階を阻害してタンパク質合成を阻害する (他の蛋白合成阻害薬と作用点が異なり交差耐性が少ない).',
     packageInsertReviewed: true,
-    packageInsertRevision: '先発品 (ザイボックス, ファイザー) が中心. 使用時は必ず最新の電子添文を確認すること.',
+    packageInsertRevision: '2026年6月改訂 第7版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00047838',
     notes: [
       DrugNote(
@@ -2420,11 +2374,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'キュビシン',
     category: DrugCategory.antimicrobial,
     spec: '静注用350mg/バイアル (500mgもあり)',
-    dose: '・敗血症, 感染性心内膜炎: 成人1日1回6mg/kgを24時間毎に30分かけて点滴静注\n'
-        '・深在性皮膚感染症等: 成人1日1回4mg/kgを24時間毎に30分かけて点滴静注\n'
-        '・小児 (敗血症): 年齢により7mg/kg (12~18歳) ~12mg/kg (1~7歳), 30~60分かけて点滴静注\n'
-        '・小児 (皮膚軟部組織感染症等): 年齢により5mg/kg (12~18歳) ~10mg/kg (1~2歳未満)\n'
-        '・肺炎には使用しないこと (肺サーファクタントにより不活化され無効)',
+    dose: '1. 敗血症・感染性心内膜炎: 1日1回6mg/kgを24時間毎に30分かけて点滴静注\n2. 深在性皮膚感染症・外傷等の二次感染: 1日1回4mg/kgを24時間毎\n3. 小児の敗血症: 1日1回7mg/kg (12-18歳未満), 9mg/kg (7-12歳未満), 12mg/kg (1-7歳未満)\n4. 小児の皮膚感染症: 1日1回5mg/kg (12-18歳未満), 7mg/kg (7-12歳未満), 9mg/kg (2-7歳未満), 10mg/kg (1-2歳未満)',
         doseLimit: '・敗血症/感染性心内膜炎: 1日1回6mg/kgまで, 24時間以上あけて投与\n・深在性皮膚感染症等: 1日1回4mg/kgまで\n・30分かけて点滴静注',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2436,7 +2386,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '手術当日も継続するが, 肺炎 (誤嚥性肺炎含む) には無効なため周術期に肺炎を合併・疑う場合は本剤を継続せず他剤へ変更する. 週1回以上のCK測定を継続し, 周術期に横紋筋融解症のリスクとなる不動化・脱水・スタチン併用がある場合は特に注意する. 好酸球性肺炎は投与2~4週後に発症しうるため, 術後に原因不明の発熱・低酸素血症が出た場合の鑑別に入れる.',
     mechanism: 'カルシウム依存性に細菌の細胞膜に結合し, 膜を脱分極させてカリウム流出を引き起こし細胞膜機能を破壊する (濃度依存性殺菌作用). 肺サーファクタントにより不活化されるため肺炎には無効である.',
     packageInsertReviewed: true,
-    packageInsertRevision: '先発品 (キュビシン, MSD). 使用時は必ず最新の電子添文を確認すること.',
+    packageInsertRevision: '2024年2月改訂 第4版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059760',
     notes: [
       DrugNote(
@@ -2530,9 +2480,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: '注射液25mg, 75mg, 100mg, 200mg (力価)',
     dilution: '添付溶解液または生理食塩液等で溶解し, 100mL前後の輸液で希釈して30分~2時間かけて点滴静注する.',
-    dose: '・成人: 1日1回150~200mg (力価) を30分~2時間かけて点滴静注\n'
-        '・小児: 1日1回4~6mg (力価) /kgを30分かけて点滴静注\n'
-        '・腎機能障害患者は投与量・間隔を減量/延長して調整する',
+    dose: '1. MRSA感染症: 1日1回150-200mgを30分-2時間かけて点滴静注\n2. 分割投与する場合: 1日150-200mgを2回に分割し点滴静注 (静脈内投与が困難なら1-2回に分割し筋注)\n3. 小児: 1日1回4-6mg/kgを30分かけて点滴静注 (必要時は2回に分割)',
         doseLimit: '・成人: 1日150~200mg (力価) まで (通常1日1回), 30分~2時間かけて点滴静注\n・小児: 1日4~6mg/kgまで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2544,7 +2492,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: 'MRSA感染症 (敗血症, 肺炎) 治療中は手術当日も継続する. 本剤とベクロニウム等の非脱分極性筋弛緩薬は互いに神経筋遮断作用を増強し, 術後の遷延性呼吸抑制・抜管遅延の原因となり得るため, 周術期に新規開始・増量する場合は筋弛緩モニタリング (TOF等) を用いて残存筋弛緩がないことを確認してから抜管する. 腎毒性のある造影剤, NSAIDs, VCM等との併用時は腎機能を要フォローする.',
     mechanism: '細菌リボソーム30Sサブユニットに結合しmRNAの誤読・タンパク質合成阻害を引き起こす (濃度依存性殺菌作用, post-antibiotic effectを有する).',
     packageInsertReviewed: true,
-    packageInsertRevision: '先発品 (ハベカシン, Meiji Seikaファルマ) ・後発品あり. 使用時は必ず最新の電子添文を確認すること.',
+    packageInsertRevision: '2026年3月改訂 第2版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00054512',
     notes: [
       DrugNote(
@@ -2617,9 +2565,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: '注射液100mg, 200mg (力価)',
     dilution: '点滴静脈内投与の場合, 通常100~500mLの補液中に100~200mg (力価) の割合で溶解し, 30分~1時間かけて投与する.',
-    dose: '・筋肉内投与: 成人1回100~200mg (力価) を1日1~2回, 小児1日4~8mg (力価) /kgを1日1~2回\n'
-        '・点滴静脈内投与: 成人1回100~200mg (力価) を1日2回, 小児1日4~8mg (力価) /kgを1日2回, 100~500mLの輸液に溶解し30分~1時間かけて投与\n'
-        '・添付文書上の承認用法は分割投与だが, 近年は有効性・安全性の観点から1日1回の高用量投与 (拡大間隔投与, 15~20mg/kg/日程度) がガイドラインで推奨されており, TDMに基づく個別化が広く行われている',
+    dose: '1. 一般感染症 (点滴静注): 1回100-200mgを1日2回, 輸液100-500mLに溶解し30分-1時間かけて投与\n2. 一般感染症 (筋注): 1回100-200mgを1日1-2回\n3. 小児: 1日4-8mg/kgを1日1-2回に分割 (点滴静注は1日2回)\n4. 新生児 (点滴静注): 1回6mg/kgを1日2回\n5. 1日1回投与 (添文外): 15-20mg/kgを1日1回, TDMで個別化',
         doseLimit: '・1回100~200mg (力価) まで, 1日2回まで (点滴静注/筋注)\n・点滴時は30分~1時間かけて投与',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2631,7 +2577,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '手術当日も治療スケジュールに沿って継続する. 麻酔薬 (特に吸入麻酔薬) や非脱分極性筋弛緩薬との併用で神経筋遮断作用が増強し呼吸抑制を来しうるため, アミカシン投与中の患者では筋弛緩薬を減量し, 筋弛緩モニタリングを行った上で抜管前に十分な拮抗/回復を確認する. 周術期の脱水・低血圧・造影剤使用は腎毒性を増強するため輸液管理に注意する.',
     mechanism: '細菌リボソーム30Sサブユニットに結合しタンパク質合成を阻害する (濃度依存性殺菌作用). ゲンタマイシン等を修飾する不活化酵素の多くに対し安定なため耐性菌に有効な場合がある.',
     packageInsertReviewed: true,
-    packageInsertRevision: '後発品が中心で製品ごとに改訂時期が異なる. 使用時は必ず最新の電子添文を確認すること.',
+    packageInsertRevision: '2026年3月改訂 第3版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00059742',
     notes: [
       DrugNote(
@@ -2698,9 +2644,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'ゲンタシン (注射液)',
     category: DrugCategory.antimicrobial,
     spec: '注射液10mg, 40mg, 60mg',
-    dose: '・成人: 1日3mg (力価) /kgを3回に分割し筋肉内注射または点滴静注. 重症例では1日5mg (力価) /kgを限度に3~4回に分割\n'
-        '・小児: 1回2.0~2.5mg (力価) /kgを1日2~3回, 点滴時は30分~2時間かけて投与\n'
-        '・添付文書上は分割投与が基本だが, 実臨床 (特に敗血症等の重症感染症) ではPK/PDの観点から1日1回投与 (拡大間隔投与) がガイドラインで広く推奨されており, TDMを併用して調整する',
+    dose: '1. グラム陰性菌感染症: 1日3mg/kgを3回に分割し点滴静注または筋注 (点滴は30分-2時間)\n2. 増量時: 1日5mg/kgを限度に3-4回に分割\n3. 小児: 1回2.0-2.5mg/kgを1日2-3回\n4. 1日1回投与 (添文外): 重症例ではPK/PDに基づき1日1回投与とし, TDMで調整',
         doseLimit: '・通常1日3mg/kgを3回に分割投与, 重症例では1日5mg/kgを限度に3~4回に分割\n・小児: 1回2.0~2.5mg/kgを1日2~3回',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2712,7 +2656,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '手術当日も治療目的の投与は継続する. 麻酔薬・筋弛緩薬との併用で神経筋遮断作用が増強され, 術後の遷延性呼吸抑制のリスクとなるため, 筋弛緩モニタリングを行い残存筋弛緩がないことを確認してから抜管する. 消化器外科等の術野汚染リスクが高い手術で単回予防投与に用いられることもあるが, その場合は執刀前の適切なタイミングでの投与が必要である.',
     mechanism: '細菌リボソーム30Sサブユニットに結合しタンパク質合成を阻害する (濃度依存性殺菌作用, post-antibiotic effectを有する).',
     packageInsertReviewed: true,
-    packageInsertRevision: '先発品 (ゲンタシン) ・後発品あり. 使用時は必ず最新の電子添文を確認すること.',
+    packageInsertRevision: '2026年4月改訂 第2版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051220',
     notes: [
       DrugNote(
@@ -2802,9 +2746,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'トブラシン (注射液)',
     category: DrugCategory.antimicrobial,
     spec: '注射液60mg, 90mg, 小児用10mg',
-    dose: '・成人: 1日120~180mg (力価) を2~3回に分割し筋肉内注射または点滴静注 (点滴時間30分~2時間)\n'
-        '・小児: 1日3mg (力価) /kgを2~3回に分割投与\n'
-        '・実臨床では他のアミノグリコシドと同様, 重症感染症では1日1回投与 (拡大間隔投与) がガイドラインで推奨されPK/PDに基づき調整される',
+    dose: '1. 膀胱炎・腎盂腎炎: 1日120mgを2回に分割し点滴静注または筋注\n2. その他の感染症: 1日180mgを2-3回に分割 (点滴は30分-2時間, 1回90mgは1時間以上)\n3. 小児: 1日3mg/kgを2-3回に分割\n4. 1日1回投与 (添文外): 重症例ではPK/PDに基づき1日1回投与とし, TDMで調整',
         doseLimit: '・1日120~180mg (力価) まで, 2~3回に分割 (筋注/点滴静注)\n・点滴時は30分~2時間かけて投与',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2816,7 +2758,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '手術当日も治療目的の投与は継続するが, 出荷停止等で入手できない場合は他のアミノグリコシド (アミカシン等) への変更を検討する. 麻酔薬・筋弛緩薬との相互作用 (神経筋遮断増強) は他のアミノグリコシドと同様に想定し, 周術期に使用する場合は筋弛緩モニタリングを行う.',
     mechanism: '細菌リボソーム30Sサブユニットに結合しタンパク質合成を阻害する (濃度依存性殺菌作用).',
     packageInsertReviewed: true,
-    packageInsertRevision: '先発品 (トブラシン). 東和薬品による製造ライン一時停止 (2023年8月) に伴う出荷停止情報あり, 使用時は必ず最新の入手可能性・電子添文を確認すること.',
+    packageInsertRevision: '2026年3月改訂 第2版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00048522',
     notes: [
       DrugNote(
@@ -2876,10 +2818,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'ストレプトマイシン硫酸塩 (注射用, 明治等)',
     category: DrugCategory.antimicrobial,
     spec: '注射用1g/バイアル (用時溶解)',
-    dose: '・結核: 成人1日1g (力価) を筋肉内注射 (高齢者60歳以上は1回0.5~0.75g)\n'
-        '・非結核性抗酸菌症 (MAC症含む): 成人1日0.75~1g (力価) を週2~3回筋肉内注射\n'
-        '・感染性心内膜炎 (腸球菌等, ペニシリン/アンピシリン併用): 添付文書の用法に準じ主治医の判断で用量調整\n'
-        '・その他感染症 (ペスト, 野兎病, ワイル病等): 成人1日1~2g (力価) を1~2回に分割筋肉内注射',
+    dose: '1. 肺結核・その他の結核症: 1日1gを筋注, 週2-3日 (60歳以上は1回0.5-0.75g, 原則他の抗結核薬と併用)\n2. 非結核性抗酸菌症 (MAC症含む): 1日0.75-1gを週2回または週3回筋注\n3. 感染性心内膜炎・ペスト・野兎病・ワイル病: 1日1-2gを1-2回に分割し筋注 (心内膜炎はベンジルペニシリンまたはアンピシリン併用時に限る)',
         doseLimit: '・結核症: 1日1g (力価) まで, 筋肉内注射 (高齢者60歳以上は1回0.5~0.75g)\n・その他感染症 (ペスト, 野兎病等): 1日1~2gまで, 1~2回に分割筋肉内注射',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -2891,7 +2830,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '結核治療中の患者では手術のために自己判断で中断せず, 主治医 (呼吸器内科等) と相談の上, 可能な限り継続する (中断は治療失敗・耐性化のリスクを高める). 筋注のみのため周術期の絶食・意識レベル低下下でも投与経路自体には影響しないが, 他のアミノグリコシド同様, 麻酔薬・筋弛緩薬との相互作用 (神経筋遮断増強) に注意し, 筋弛緩モニタリングを行う. 結核患者の周術期は感染対策 (空気予防策) も重要である.',
     mechanism: '細菌リボソーム30Sサブユニットに結合しタンパク質合成を阻害する (殺菌的). 抗結核薬としては細胞壁合成阻害薬ではなく蛋白合成阻害薬に分類される.',
     packageInsertReviewed: true,
-    packageInsertRevision: '明治製「ストレプトマイシン硫酸塩注射用1g」等. 使用時は必ず最新の電子添文を確認すること.',
+    packageInsertRevision: '2023年6月作成 第1版',
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00071158',
     notes: [
       DrugNote(
@@ -2946,10 +2885,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'クラリシッド/クラリス',
     category: DrugCategory.antimicrobial,
     concentration: '該当なし (内服剤のみ, 注射剤は国内未承認)',
-    dose: '・一般感染症: 通常成人1日400mg (力価) を2回に分割経口投与\n'
-        '・非結核性抗酸菌症: 1日400~800mg (力価) を分1~2\n'
-        '・H. ピロリ除菌: クラリスロマイシン1回200mg + アモキシシリン1回750mg + PPIを1日2回7日間, 除菌不成功例は1回400mgへ増量可\n'
-        '・小児用量はドライシロップで別途規定',
+    dose: '1. 一般感染症: 1日400mgを2回に分割し経口\n2. 非結核性抗酸菌症: 1日800mgを2回に分割し経口\n3. H. ピロリ除菌: 1回200mgを1日2回, 7日間 (アモキシシリン1回750mg + PPI併用, 1回400mgを1日2回まで増量可)',
         doseLimit: '・非結核性抗酸菌症: 1日800mg (力価) まで, 分1~2\n・H. ピロリ除菌: 1回400mgまで (除菌不成功例で増量時), 1日2回',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -2961,7 +2897,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '経口剤のみで緊急静注は不可. 継続中の感染症治療目的であれば当日朝まで内服可とし, 絶飲食で内服できない期間は中断, 術後速やかに再開する. 最大の注意点はCYP3A4/P糖蛋白質の強力な阻害作用で, ミダゾラム, フェンタニル, カルシウム拮抗薬, タクロリムス等の血中濃度が上昇し作用が増強するおそれがあるため, 併用薬の減量や慎重なモニタリングを要する. QT延長薬 (オンダンセトロン, ドロペリドール等の制吐薬含む) との併用でTdPリスクが加算される可能性があり, 術中心電図モニタリングに留意する.',
     mechanism: '細菌の50Sリボソームサブユニットに結合し蛋白合成を阻害する (静菌的, 高濃度では殺菌的).',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年03月17日 改訂版 (クラリシッド錠200mg)',
+    packageInsertRevision: '2026年3月改訂 第5版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530213_6149003F2020_3_05',
     notes: [
       DrugNote(
@@ -3031,10 +2967,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: '注射用水4.8mLで完全に溶解し (100mg/mL) を確認後, 輸液500mLで希釈し1mg/mLとする. 1mg/mLを超える濃度では投与しない (注射部位疼痛の発現頻度が上昇). 5%ブドウ糖注射液等の配合変化のない輸液を使用し, 溶解後は速やかに使用する.',
     concentration: '1バイアル524.1mg (アジスロマイシン水和物, アジスロマイシンとして500.0mg力価) の凍結乾燥末. 注射用水4.8mLで溶解すると100mg/mL',
-    dose: '・注射: 成人にはアジスロマイシンとして500mg (力価) を1日1回, 2時間かけて点滴静注する\n'
-        '・肺炎: 注射剤2~5日間の後, 経口剤500mg (力価) 1日1回に切替, 総投与期間は合計7~10日間\n'
-        '・骨盤内炎症性疾患: 注射剤1~2日間の後, 経口剤250mg (力価) 1日1回に切替, 総投与期間は合計7日間\n'
-        '・経口単独: 適応症により250~500mg (力価) 1日1回, SR製剤 (単回用ドライシロップ2g) は多くの適応症で1回のみ投与',
+    dose: '1. 肺炎・骨盤内炎症性疾患 (注射): 500mgを1日1回, 2時間かけて点滴静注\n2. 一般感染症 (経口): 500mgを1日1回, 3日間 (総量1.5g)\n3. 尿道炎・子宮頸管炎 (経口): 1000mgを1回経口\n4. 骨盤内炎症性疾患 (経口切替): 注射剤による治療後に250mgを1日1回経口',
         doseLimit: '・注射: 1日1回500mg (力価) が上限, 2時間かけて点滴静注 (急速静注不可)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3047,8 +2980,8 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '組織内半減期が長いため (t1/2は単回投与でおよそ65~90時間), 手術当日休薬しても組織内濃度は数日間維持される. 緊急感染症治療で静注が必要な場合に選択できる数少ない静注可能マクロライドだが, 必ず2時間かけて点滴し急速静注はできないため即効的な使い方はできない. QT延長のある患者や他のQT延長薬 (制吐薬, 一部抗不整脈薬) 併用時は術中心電図モニターを強化する.',
     mechanism: '細菌の70Sリボソーム50Sサブユニットに結合し蛋白合成を阻害する.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年2月改訂 (第2版), ジスロマック点滴静注用500mg',
-    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/6149400D1021_2?user=1',
+    packageInsertRevision: '2026年2月改訂 第2版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_6149400D1021_2_04',
     notes: [
       DrugNote(
         '薬物動態',
@@ -3108,8 +3041,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: '希釈せず投与可能な濃度に調製済み. 水分制限時は無希釈投与も可 (太い静脈を選択). 最低投与時間は1時間 (30分以内の急速投与は避ける).',
     concentration: '200mg/100mLバッグ, 400mg/200mLバッグ, pH3.9~4.5',
-    dose: '・注射: 通常成人1回400mgを1日2回, 1時間以上かけて点滴静注 (患者の状態により1日3回まで増量可)\n'
-        '・経口: 通常成人1回100~200mgを1日2~3回経口投与, 感染症の種類・症状により適宜増減',
+    dose: '1. 各種感染症 (注射): 1回400mgを1日2回, 1時間かけて点滴静注 (状態により1日3回まで増量可)\n2. 各種感染症 (経口): 1回100-200mgを1日2-3回\n3. 炭疽 (経口): 1回400mgを1日2回',
         doseLimit: '・注射: 1回400mgを1日3回まで (通常1日2回, 状態により増量), 1時間以上かけて点滴静注\n・経口: 1回200mgを1日3回まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3121,8 +3053,8 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '緊急静注可能な広域抗菌薬で緑膿菌カバーが必要な場面で有用. NSAIDs併用による痙攣リスクに留意 (周術期はNSAIDsが多用されるため注意). 経口剤は制酸剤 (Ca, Mg, Al含有) や経管栄養剤とキレートを形成し吸収が低下するため, 経管投与時は前後2時間程度あける. QT延長薬 (制吐薬等) との併用時はTdPリスクに注意する.',
     mechanism: '細菌のDNAジャイレース (トポイソメラーゼII) およびトポイソメラーゼIVを阻害しDNA複製を阻害する (殺菌的).',
     packageInsertReviewed: true,
-    packageInsertRevision: '2022年09月12日版, シプロキサン注200mg/400mg',
-    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/630004_6241400A4021_1_16',
+    packageInsertRevision: '2026年9月改訂 第2版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/630004_6241400A4021_1_17',
     notes: [
       DrugNote(
         '薬物動態',
@@ -3217,8 +3149,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: 'バッグ製剤はそのまま使用可能. バイアル製剤は添付文書の指示に従い希釈して使用する.',
     concentration: 'バッグ製剤500mg/100mL, バイアル製剤500mg/20mL',
-    dose: '・通常成人: レボフロキサシンとして1回500mgを1日1回, 経口または点滴静注 (点滴静注は約60分かけて投与)\n'
-        '・生物学的利用率がほぼ100%のため, 経口・注射で同一用量として切り替え可能',
+    dose: '1. 各種感染症 (注射): 1回500mgを1日1回, 約60分かけて点滴静注\n2. 各種感染症 (経口): 1回500mgを1日1回 (耐性菌抑制のため分割投与は避け1日量を1回で投与)\n3. 腸チフス・パラチフス (経口): 1回500mgを1日1回, 14日間',
         doseLimit: '・1日500mg (力価) が上限, 1日1回, 60分かけて点滴静注 (急速投与は避ける)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3231,7 +3162,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '注射・経口とも生物学的利用率が高く用量を変えず切り替えられるため, 術前後の継続感染症治療 (肺炎, 尿路感染症等) に使いやすい. NSAIDs併用時の痙攣リスク, 糖尿病患者での低血糖 (周術期の血糖変動と紛らわしい) に注意する. 大動脈手術予定患者や大動脈瘤リスクのある患者では投与の要否を再検討する.',
     mechanism: 'DNAジャイレース, トポイソメラーゼIVを阻害しDNA複製を阻害する (殺菌的). オフロキサシンの光学活性体 (S体).',
     packageInsertReviewed: true,
-    packageInsertRevision: '2025年05月20日版, クラビット点滴静注500mg',
+    packageInsertRevision: '2020年8月改訂 第1版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_6241402A1021_1_16',
     notes: [
       DrugNote(
@@ -3319,8 +3250,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: '既に希釈済みのバッグ製剤としてそのまま投与する. 他剤・輸液との配合変化が報告されており混注は避ける.',
     concentration: '300mg/100mL, 500mg/100mL (いずれもNa 15.4mEq/100mL含有)',
-    dose: '・通常: 1日1000mgを2回に分けて点滴静注 (30分~1時間かけて), 症状により1日600mgも選択可\n'
-        '・重症 (敗血症, 肺炎球菌性肺炎, 重症呼吸器感染症等): 1日2000mgを2回に分けて点滴静注 (1時間かけて)',
+    dose: '1. 一般感染症: 1日1000mgを2回に分割し30分-1時間かけて点滴静注 (年齢・症状により1日600mgを2回に分割も可)\n2. 敗血症・肺炎球菌性肺炎・重症難治性呼吸器感染症: 1日2000mgを2回に分割し1時間かけて点滴静注',
         doseLimit: '・1日2000mg (力価) まで, 2回に分けて1時間かけて点滴静注 (敗血症等重症例)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3333,7 +3263,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '経口剤がなく静注専用のため, 絶飲食下でも継続投与しやすい重症感染症治療薬. Na含有量が比較的多く (300~500mgあたりNa 15.4mEq), 心不全患者や厳格な塩分制限が必要な患者では総投与量・総Na負荷に留意する. NSAIDs併用時の痙攣リスクに注意する.',
     mechanism: 'DNAジャイレース, トポイソメラーゼIVを阻害しDNA複製を阻害する (殺菌的).',
     packageInsertReviewed: true,
-    packageInsertRevision: '2025年05月19日版, パシル点滴静注液300mg/500mg',
+    packageInsertRevision: '2025年5月改訂 第3版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400022_6241401G1020_2_11',
     notes: [
       DrugNote(
@@ -3408,10 +3338,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: '注射剤は1アンプルあたり輸液125mLの割合で希釈 (水分制限患者では75mL), 1~2時間かけて点滴静注する.',
     concentration: '注射: 1アンプル5mL中トリメトプリム80mg/スルファメトキサゾール400mg. 経口: バクタ配合錠1錠中スルファメトキサゾール400mg/トリメトプリム80mg (比率5:1)',
-    dose: '・一般感染症 (経口): 通常成人1日4錠を2回に分割経口投与\n'
-        '・ニューモシスチス肺炎治療 (経口): 1日9~12錠を3~4回に分割経口投与\n'
-        '・ニューモシスチス肺炎予防 (経口): 1~2錠を1回, 連日または週3日投与\n'
-        '・注射 (PCP治療, 経口不能時): トリメトプリムとして1日15~20mg/kgを3回に分け, 1~2時間かけて点滴静注',
+    dose: '1. 一般感染症 (経口): 1日4錠を2回に分割\n2. ニューモシスチス肺炎の治療 (経口): 1日9-12錠を3-4回に分割\n3. ニューモシスチス肺炎の発症抑制 (経口): 1日1-2錠を1回, 連日または週3日\n4. ニューモシスチス肺炎の治療 (注射): トリメトプリムとして1日15-20mg/kgを3回に分割し1-2時間かけて点滴静注\n5. 腎機能低下時: CCr 15-30mL/minは通常の1/2量, 15mL/min未満は投与しないことが望ましい',
         doseLimit: '・ニューモシスチス肺炎治療 (経口): 1日9~12錠を3~4回に分割 (最大12錠/日)\n・ニューモシスチス肺炎治療 (静注, 経口不能時): トリメトプリムとして1日15~20mg/kgを3回に分割',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3424,7 +3351,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '高カリウム血症, 低ナトリウム血症を起こしうるため, 周術期の輸液・電解質管理下では血清カリウムのモニタリングに留意する (特に腎機能低下例, RAS阻害薬併用例). トリメトプリムのCYP2C8阻害によりメトトレキサート, ワルファリン, スルホニル尿素薬, レパグリニドの作用が増強される. PCP治療継続が必要な免疫抑制患者で経口不能時は静注へ切り替え可能.',
     mechanism: 'スルファメトキサゾールがジヒドロプテロイン酸合成酵素を, トリメトプリムがジヒドロ葉酸還元酵素を阻害し, 葉酸合成を二段階で遮断する (相乗的抗菌作用).',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年06月16日版 (バクタ配合錠), 注射剤は2025年頃改訂版 (バクトラミン注)',
+    packageInsertRevision: '2026年6月改訂 第7版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/343018_6290100D1088_2_09',
     notes: [
       DrugNote(
@@ -3502,8 +3429,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: '100~500mLの糖液, 電解質液, アミノ酸製剤等に溶解する (注射用水のみでは等張とならず単独使用不可). 溶解後は12時間以内に投与を終了し, 注射速度はできるだけ遅くする.',
     concentration: '1バイアル100mg (力価)',
-    dose: '・注射: 初回100~200mg (力価), 以後12時間ないし24時間ごとに100mg (力価) を補液に溶解し, 30分~2時間かけて点滴静注する. 経口投与不能な患者及び救急の場合に行い, 経口投与が可能になれば経口用剤に切り替える\n'
-        '・経口: 通常成人1回100mgを12時間ごと (1日200mg)',
+    dose: '1. 各種感染症 (注射): 初回100-200mg, 以後12時間または24時間ごとに100mgを補液に溶解し30分-2時間かけて点滴静注\n2. 各種感染症 (経口): 初回100-200mg, 以後12時間または24時間ごとに100mg',
         doseLimit: '・注射: 初回100~200mgの後, 12時間または24時間ごとに100mg (力価)\n・経口: 1回100mgを12時間ごと (1日200mg)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3516,7 +3442,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '経口・注射どちらも使用可能で切り替えが容易. 前庭障害 (めまい, ふらつき) の副作用があり, 術後の意識・平衡機能評価と紛らわしい可能性があるため留意する. 光線過敏症があるため皮膚保護にも注意する. テトラサイクリン系は非脱分極性筋弛緩薬の作用を軽度増強する可能性が文献的に指摘されており, 高用量・多剤併用時は筋弛緩モニタリングを意識する.',
     mechanism: '細菌の30Sリボソームサブユニットに結合し, アミノアシルtRNAのリボソームへの結合を阻害して蛋白合成を阻害する (静菌的).',
     packageInsertReviewed: true,
-    packageInsertRevision: 'ミノサイクリン塩酸塩点滴静注用100mg (後発品) 添付文書に基づく (先発ミノマイシン点滴静注用100mgと同一用法用量)',
+    packageInsertRevision: '2026年6月改訂 第3版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/581120_6152401F1162_1_05',
     notes: [
       DrugNote(
@@ -3609,9 +3535,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: '本剤300~600mg (力価) あたり100~250mLの日局5%ブドウ糖注射液, 生理食塩液またはアミノ酸製剤等の補液に溶解し, 30分~1時間かけて点滴静注する.',
     concentration: '300mg/2mL, 600mg/4mL (ベンジルアルコール含有)',
-    dose: '・注射 (点滴静注): 通常成人1日600~1200mg (力価) を2~4回に分割. 難治性・重症感染症では1日最大2400mg (力価) まで増量可\n'
-        '・注射 (筋注): 1日600~1200mg (力価) を2~4回に分割\n'
-        '・経口: 通常成人1回150mgを1日3~4回',
+    dose: '1. 各種感染症 (点滴静注): 1日600-1200mgを2-4回に分割, 300-600mgあたり100-250mLに溶解し30分-1時間で投与\n2. 重症・難治性 (点滴静注): 1日2400mgまで, 2-4回に分割\n3. 各種感染症 (筋注): 1日600-1200mgを2-4回に分割\n4. 各種感染症 (経口): 1回150mgを6時間ごと, 重症は1回300mgを8時間ごと',
         doseLimit: '・注射: 通常1日600~1200mg (力価) を2~4回に分割, 難治性・重症例では1日2400mg (力価) まで\n・経口: 1回150mgを1日3~4回',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3624,7 +3548,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '神経筋遮断作用を有し, ロクロニウム等の非脱分極性筋弛緩薬の作用を増強するため, 術中投与時は筋弛緩モニタリング (TOF) を強化し, 抜管時の残存筋弛緩に注意する. Clostridioides difficile感染症 (CDI) のリスクが抗菌薬の中でも高いため, 術後下痢の原因として念頭に置く. 壊死性筋膜炎やペニシリンアレルギー患者の代替薬として周術期に使用されることがある.',
     mechanism: '細菌の50Sリボソームサブユニットに結合し蛋白合成を阻害する (静菌的, 高濃度で殺菌的). マクロライドと結合部位が近接し交差耐性がある.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年02月10日版, ダラシンS注射液300mg/600mg',
+    packageInsertRevision: '2026年2月改訂 第2版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_6112401A1100_3_04',
     notes: [
       DrugNote(
@@ -3727,8 +3651,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'リファジン',
     category: DrugCategory.antimicrobial,
     concentration: '該当なし (内服剤のみ, 注射剤は国内未承認)',
-    dose: '・結核症: 通常成人1日450mgを1日1回, 食前 (空腹時) に経口投与 (体重により300~600mgの範囲で調整)\n'
-        '・非結核性抗酸菌症等では他剤併用療法の一部として使用されることもある',
+    dose: '1. 肺結核・その他の結核症: 1回450mgを1日1回毎日, 朝食前空腹時 (感性併用剤があれば週2日投与も可)\n2. 非結核性抗酸菌症 (MAC症含む): 1回450mgを1日1回毎日, 朝食前空腹時 (1日最大600mg)\n3. ハンセン病: 1回600mgを月1-2回, または1回450mgを1日1回毎日',
         doseLimit: '・結核症: 1日1回600mg (力価) まで (体重により300~600mgの範囲で調整), 食前空腹時に経口投与',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -3740,7 +3663,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '強力なCYP3A4・CYP2C9等薬物代謝酵素誘導薬であり, 周術期に使用する多数の薬剤 (ミダゾラム, フェンタニル, ロクロニウム等の非脱分極性筋弛緩薬, ワルファリン, カルシウム拮抗薬, ステロイド, 一部オピオイド) の代謝を促進し作用を減弱させるため, 麻酔薬・筋弛緩薬の必要量増加を想定した投与量調整とモニタリングを行う. 結核治療の継続性が重要なため通常は術前休薬せず継続する. 体液 (尿, 汗, 涙, 唾液) が橙赤色に着色するため, 術中の尿量・体液の色調変化を出血や病態変化と誤認しないよう周知する.',
     mechanism: '細菌のDNA依存性RNAポリメラーゼを阻害しRNA合成を阻害する (殺菌的).',
     packageInsertReviewed: true,
-    packageInsertRevision: '2026年06月16日版, リファジンカプセル150mg',
+    packageInsertRevision: '2026年6月改訂 第6版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_6164001M1216_1_18',
     notes: [
       DrugNote(
@@ -3810,10 +3733,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: 'アネメトロは希釈不要のプレフィルド製剤であり, 20分以上かけて点滴静注する.',
     concentration: '注射: 1バイアル100mL中メトロニダゾール500mgの既溶解製剤',
-    dose: '・注射 (嫌気性菌感染症): 成人1回500mgを1日3回, 20分以上かけて点滴静注 (重症・難治性では1日4回まで)\n'
-        '・経口 (嫌気性菌感染症, 感染性腸炎等): 適応症に応じた用法用量が規定されている\n'
-        '・トリコモナス症: 経口剤で規定期間投与\n'
-        '・ヘリコバクター・ピロリ二次除菌: クラリスロマイシンの代わりにメトロニダゾールを用いる3剤併用療法',
+    dose: '1. 嫌気性菌感染症 (注射): 1回500mgを1日3回, 20分以上かけて点滴静注 (難治性・重症は1日4回)\n2. 嫌気性菌感染症 (経口): 1回500mgを1日3回または4回\n3. 感染性腸炎 (経口): 1回250mgを1日4回または1回500mgを1日3回, 10-14日間\n4. アメーバ赤痢 (経口): 1回500mgを1日3回, 10日間 (症状により1回750mgを1日3回)\n5. H. ピロリ二次除菌 (経口): 1回250mgを1日2回, 7日間 (アモキシシリン1回750mg + PPI併用)',
         doseLimit: '・注射: 1回500mgを1日3回, 20分以上かけて点滴静注\n・難治性・重症感染症: 1回500mgを1日4回まで\n・投与期間が10日を超える場合は末梢神経障害等の副作用に特に注意 (添付文書上の注意)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3826,7 +3746,7 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: 'アルコール (消毒用エタノールを含む輸液・薬剤, 口腔ケア用アルコール含嗽剤等) との併用でジスルフィラム様反応 (顔面紅潮, 頭痛, 嘔気, 動悸) を起こすため, 周術期はエタノール含有製剤 (リトナビル内用液等) や皮膚消毒用アルコールの経静脈的混入に注意する. ワルファリン作用増強の報告があり, 抗凝固療法中の患者では留意する.',
     mechanism: '嫌気性菌・原虫内でニトロ基が還元されフリーラジカル等の細胞毒性物質を生成し, DNAを損傷して殺菌的に作用する.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2025年11月20日版, アネメトロ点滴静注液500mg',
+    packageInsertRevision: '2025年11月改訂 第5版',
     packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_6419401A1027_2_06',
     notes: [
       DrugNote(
@@ -3913,7 +3833,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     dilution: '1バイアルに注射用水または生理食塩液2mLを加え, 泡立てないように穏やかに溶解し, 生理食塩液で希釈して総量50mLとし, 30分以上かけて点滴静注する.',
     concentration: '1バイアル150mg (力価) (コリスチンメタンスルホン酸ナトリウムとしてコリスチン172.5mg含有, 調製時の損失を考慮した過量充填)',
-    dose: '・成人: コリスチンとして1回1.25~2.5mg (力価) /kgを1日2回, 30分以上かけて点滴静注 (腎機能に応じて調整)',
+    dose: '1. 多剤耐性グラム陰性菌感染症: 1回1.25-2.5mg/kgを1日2回, 30分以上かけて点滴静注\n2. 腎機能低下時 (CCr mL/min): 50-79は1回1.25-1.9mg/kgを1日2回, 30-49は1回1.25mg/kgを1日2回または1回2.5mg/kgを1日1回, 10-29は1回1.5mg/kgを36時間ごと',
     doseLimit: '・1回2.5mg (力価) /kgまで, 1日2回まで\n・30分以上かけて点滴静注',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3926,8 +3846,8 @@ const List<Drug> kAntimicrobialDrugs = [
     periop: '神経筋遮断作用 (非脱分極性) を有し, 非脱分極性筋弛緩薬の作用を増強するため, 術中の筋弛緩モニタリングと術後の残存筋弛緩・呼吸抑制に注意する. 腎毒性が高頻度であり, 周術期の腎機能変動 (脱水, 造影剤, 他の腎毒性薬剤併用) と相まって急性腎障害のリスクが上昇するため, 腎機能・尿量を厳重にモニタリングする. 多剤耐性菌感染症治療の最終手段薬であり, 自己判断での中断は避け, 感染症科・薬剤師と連携して継続の可否を判断する.',
     mechanism: '細菌外膜のリポ多糖 (LPS) に結合し, 細胞膜の透過性を変化させて細胞内容物を漏出させ殺菌的に作用する (界面活性剤様作用).',
     packageInsertReviewed: true,
-    packageInsertRevision: '2024年05月08日版, オルドレブ点滴静注用150mg',
-    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/340278_6125400D4029_1_05',
+    packageInsertRevision: '2026年8月改訂 第3版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/340278_6125400D4029_1_06',
     notes: [
       DrugNote(
         '薬物動態',
@@ -3969,10 +3889,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: 'アムビゾーム点滴静注用50mg (1バイアル中アムホテリシンB 50mg)',
     dilution: '注射用水12mLで溶解し4mg/mLとする. さらに5%ブドウ糖注射液で希釈する (生理食塩液は不可, 沈殿を生じる). 2.5mg/kg/日未満投与時は100mL, 2.5mg/kg/日以上投与時は250mLへの希釈が望ましい',
     concentration: '溶解後4mg/mL, 希釈後は概ね0.2-2mg/mL',
-    dose: '・深在性真菌症: アムホテリシンBとして1日1回2.5mg/kgを1-2時間以上かけて点滴静注. 症状に応じ1日総投与量5mg/kgまで増量可\n'
-        '・クリプトコッカス髄膜炎の重症例: 1日6mg/kgまで増量可\n'
-        '・造血幹細胞移植等における発熱性好中球減少症のエンピリック治療: 1日1回2.5mg/kgを点滴静注\n'
-        '・投与時間: 1回1-2時間以上かけて点滴静注 (急速静注は不可)',
+    dose: '1. 深在性真菌症: 1日1回2.5mg/kgを1-2時間以上かけて点滴静注 (1日総量5mg/kgまで)\n2. クリプトコッカス髄膜炎: 1日6mg/kgまで増量可\n3. 真菌感染が疑われる発熱性好中球減少症: 1日1回2.5mg/kgを1-2時間以上かけて点滴静注\n4. リーシュマニア症: 1日1回2.5mg/kg (免疫不全例は4.0mg/kg) を規定日に投与',
         doseLimit: '・1日総投与量5mg/kgまで (クリプトコッカス髄膜炎の重症例は6mg/kgまで)\n・1回1-2時間以上かけて点滴静注 (急速静注は不可)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -3983,6 +3900,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '明確な用量換算表はないが, 腎排泄はわずかで, 尿細管障害による腎機能悪化・低K血症の頻度が高いため, 定期的な腎機能・電解質モニタリングを行い, Cr上昇時は減量・休薬を考慮する',
     periop: '深在性真菌症の治療中は手術当日も継続する. アムホテリシンB自体はCYP代謝を受けずCYPの阻害・誘導もないため, ミダゾラムやフェンタニルなど麻酔薬との直接的な薬物相互作用は乏しい. 一方で腎毒性・低K血症が高頻度に出現するため, 術前に腎機能と血清K値を確認し補正しておく. 低K血症は非脱分極性筋弛緩薬の作用遷延, 不整脈, ジギタリス中毒のリスクを高めるため術中も電解質をフォローする. 腎毒性のあるアミノグリコシド系, シクロスポリン, シスプラチン, 造影剤との併用時は腎機能を特に注意して観察する. リポソーマル製剤は従来のアムホテリシンBデオキシコール酸塩 (ファンギゾン) に比べ腎毒性・投与時反応が有意に軽減されており, 周術期管理も比較的容易である',
     mechanism: '真菌細胞膜のエルゴステロールに結合して細孔を形成し, 膜透過性を亢進させ細胞内容物を漏出させることで殺菌的に作用する. リポソーム製剤化により腎細胞への取り込みが減少し, 腎毒性・投与時反応が従来製剤より軽減される',
+    packageInsertRevision: '2022年10月改訂 第1版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051538',
     notes: [
@@ -4054,11 +3972,7 @@ const List<Drug> kAntimicrobialDrugs = [
     spec: 'ジフルカンカプセル50mg, 100mg. フルコナゾール静注液50mg/50mL, 100mg/50mL, 200mg/100mL (ジェネリック)',
     dilution: '静注液は溶解済みのプレフィルドバッグ/ボトル製剤で希釈操作は不要. アムホテリシンBとの混注は避ける',
     concentration: '静注液は1mg/mL',
-    dose: '・カンジダ症: 50-100mgを1日1回経口または静注. 重症例は最大400mg/日\n'
-        '・クリプトコッカス症: 50-200mgを1日1回, 重症例は最大400mg/日\n'
-        '・造血幹細胞移植時の真菌感染予防: 400mgを1日1回\n'
-        '・腟炎: 150mgを1回経口投与\n'
-        '・静注時の投与速度: 1分間に10mLを超えない速度で緩徐に投与 (急速静注は行わない)',
+    dose: '1. カンジダ症: 50-100mgを1日1回, 経口または静注\n2. クリプトコッカス症: 50-200mgを1日1回 (重症・難治例は1日400mgまで)\n3. 造血幹細胞移植時の深在性真菌症予防: 400mgを1日1回\n4. カンジダ腟炎・外陰腟炎: 150mgを1回経口\n5. 腎機能低下時: CCr 50mL/min以下は半量, 透析例は透析終了後に通常量',
         doseLimit: '・1日400mgまで (重症例)\n・静注時は1分間に10mLを超えない速度で緩徐に投与',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4068,6 +3982,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: 'クレアチニンクリアランス50mL/min以下 (透析患者を除く) では維持量を半量に減量する. 血液透析患者は透析終了後に通常用量を投与する',
     periop: '真菌感染症治療中は手術当日も原則継続する. 内服・静注とも生物学的利用率がほぼ同等でありNPO期間中は静注へのスイッチが容易である. 麻酔科的に最重要なのはCYP2C9, CYP2C19, CYP3A4の強い阻害作用で, ミダゾラム, フェンタニル, スタチン系薬剤, タクロリムス・シクロスポリン等の免疫抑制薬, ワルファリン, スルホニル尿素薬の血中濃度・作用が増強しうる点である. 特にミダゾラムは鎮静遷延, フェンタニルは作用遷延のリスクがあるため, 術中の鎮静・鎮痛薬は少量から漸増し反応をみながら調節する. QT延長のリスクがあるため電解質異常やQT延長作用のある薬剤との併用時は心電図モニタリングを行う',
     mechanism: '真菌のCYP51 (ラノステロール14α-脱メチル化酵素) を選択的に阻害しエルゴステロール合成を阻害することで, 細胞膜の透過性を変化させ抗真菌作用 (静菌的) を発揮する',
+    packageInsertRevision: '2026年4月改訂 第5版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001295',
     notes: [
@@ -4174,9 +4089,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: 'プロジフ静注液100 (1.25mL), 200 (2.5mL), 400 (5mL) - いずれもホスフルコナゾールとしての含量',
     concentration: '約80mg/mL',
-    dose: '・カンジダ症: 初日・2日目にホスフルコナゾール126.1-252.3mg (フルコナゾール換算100-200mg相当) を1日1回, 3日目以降は維持量として63.1-126.1mg (フルコナゾール換算50-100mg相当) を1日1回静注. 重症例は維持量を倍量まで増量可\n'
-        '・クリプトコッカス症: 初日・2日目に126.1-504.5mgを1日1回, 3日目以降は63.1-252.3mgを1日1回静注. 重症例は倍量まで増量可\n'
-        '・投与速度: 10mL/分を超えない速度で緩徐に静注する. 他剤・輸液との混合は避ける',
+    dose: '1. カンジダ症: 初日・2日目に126.1-252.3mgを1日1回静注, 3日目以降は維持量63.1-126.1mgを1日1回\n2. クリプトコッカス症: 初日・2日目に126.1-504.5mgを1日1回静注, 3日目以降は維持量63.1-252.3mgを1日1回\n3. 重症・難治例: 維持量を504.5mgまで増量可 (初日・2日目は1009mgまで)',
         doseLimit: '・フルコナゾール換算で1日400mgまで (重症例)\n・10mL/分を超えない速度で緩徐に静注',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4186,6 +4099,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '活性代謝物であるフルコナゾールが腎排泄型であるため, 腎機能障害患者ではフルコナゾール換算に準じた減量または投与間隔の延長を考慮する. 具体的な換算は電子添文のクレアチニンクリアランス別投与量を参照する',
     periop: '経口摂取不能な周術期患者において静注のみでフルコナゾール相当の血中濃度を得られる薬剤であり, 術前後の真菌感染症治療・予防に有用である. 加水分解後のフルコナゾールがCYP2C9, CYP2C19, CYP3A4を強力に阻害するため, ミダゾラム, フェンタニル, スタチン, 免疫抑制薬 (タクロリムス, シクロスポリン) の血中濃度上昇に注意し, 術中の鎮静・鎮痛薬は少量から漸増する. 禁忌薬 (トリアゾラム, エルゴタミン系, キニジン, ピモジド等) を持参薬として服用していないか術前に確認する',
     mechanism: '体内でアルカリホスファターゼにより速やかに加水分解されフルコナゾールとなり, 真菌のCYP51を阻害してエルゴステロール合成を阻害する',
+    packageInsertRevision: '2026年4月改訂 第5版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00049849',
     notes: [
@@ -4256,11 +4170,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: 'イトリゾールカプセル50, イトリゾール注1% (250mg/25mL). イトリゾール内用液1%は販売中止',
     concentration: '注1%は10mg/mL',
-    dose: '・内臓真菌症 (経口): 100-200mgを1日1回食直後経口投与\n'
-        '・表在性皮膚真菌症 (経口): 50-100mgを1日1回食直後経口投与\n'
-        '・爪白癬パルス療法 (経口): 1回200mgを1日2回食直後, 1週間投与後3週間休薬を1サイクルとし3サイクル反復\n'
-        '・注射剤: 投与開始2日間は1日400mgを2回に分割し必ず専用フィルターセットを用いて1時間かけて点滴静注, 3日目以降は1日1回200mgを1時間かけて点滴静注\n'
-        '・注射剤の投与期間: 添加物シクロデキストリンの蓄積を避けるため長期連用は避け, 経口投与が可能になれば速やかに切替える',
+    dose: '1. 内臓真菌症 (経口): 100-200mgを1日1回, 食直後 (注射剤からの切替時は1回200mgを1日2回)\n2. 深在性皮膚真菌症 (経口): 100-200mgを1日1回, 食直後 (1日最高200mg)\n3. 表在性皮膚真菌症 (経口): 50-100mgを1日1回, 食直後 (爪カンジダ症・カンジダ性爪囲爪炎は100mg)\n4. 爪白癬パルス療法 (経口): 1回200mgを1日2回を1週間, 3週間休薬を1サイクルとし3サイクル',
         doseLimit: '・注射剤の投与期間は14日以内が目安, 添加物シクロデキストリンの蓄積を避けるため (添文外)\n・爪白癬パルス療法: 1週間投与+3週間休薬を1サイクルとして3サイクルまで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4270,6 +4180,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '経口剤は腎機能による用量調節の明確な基準はない. 注射剤は添加物ヒドロキシプロピル-β-シクロデキストリンが腎排泄されるため, 中等度以上の腎機能障害では推奨されず経口剤への切替を考慮する',
     periop: '抗真菌薬治療中は可能な限り継続するが, 内服から注射剤へ切替える場合は腎機能を確認したうえで判断する. 麻酔科的にはCYP3A4の強力な阻害作用が最重要で, ミダゾラム, フェンタニル, スタチン系薬剤 (シンバスタチンは併用禁忌), 免疫抑制薬 (タクロリムス, シクロスポリン) の血中濃度が著明に上昇しうるため, 周術期の鎮静・鎮痛薬は減量・慎重投与とする. QT延長のリスクがある禁忌薬 (ピモジド, キニジン等) を持参薬として服用していないか術前に確認する. 陰性変力作用 (うっ血性心不全) の報告があるため心機能低下患者では注意する',
     mechanism: '真菌のCYP51を阻害しエルゴステロール合成を阻害する. 自身もCYP3A4により代謝されるとともにCYP3A4及びP糖蛋白に対して強い阻害作用を示すため, 他のアゾール系より相互作用が広範である',
+    packageInsertRevision: '2026年8月改訂 第8版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00001445',
     notes: [
@@ -4360,10 +4271,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: 'ブイフェンド静注用200mg, 錠50mg・200mg, ドライシロップ2800mg (溶解後28mg/mL)',
     dilution: '注射用水19mLで溶解し10mg/mLとした後, 生理食塩液等で0.5-5mg/mLに希釈する',
-    dose: '・静注 (成人): 初日6mg/kgを1日2回, 2日目以降は3-4mg/kgを1日2回, いずれも点滴静注\n'
-        '・静注の投与速度: 1時間あたり3mg/kgを超えない速度で点滴 (急速静注は不可)\n'
-        '・経口 (成人, 体重40kg以上): 初日400mgを1日2回, 2日目以降は150-200mgを1日2回食間投与 (効果不十分時は300mg/回まで増量可)\n'
-        '・腎機能障害 (CCr50未満) では注射剤中の添加物蓄積により経口剤への切替を優先する',
+    dose: '1. 導入 (静注): 1回6mg/kgを1日2回, 初日のみ\n2. 維持 (静注): 1回3mg/kgまたは4mg/kgを1日2回, 1時間あたり3mg/kgを超えない速度で点滴\n3. 導入 (経口, 体重40kg以上): 1回300mgを1日2回, 初日のみ\n4. 維持 (経口, 体重40kg以上): 1回150-200mgを1日2回, 食間 (増量上限は1回300mgを1日2回)',
         doseLimit: '・静注: 1時間あたり3mg/kgを超えない速度で点滴 (急速静注は不可)\n・経口: 初日400mgまで, 2日目以降は300mgまで (いずれも1日2回)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4373,6 +4281,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '静注時, CCr50mL/min未満では添加物SBECD (スルホブチルエーテルβシクロデキストリンナトリウム) の蓄積により腎機能をさらに悪化させるおそれがあるため, 治療上やむを得ない場合を除き注射剤は投与せず経口剤を考慮する. 経口剤自体はボリコナゾールが主にCYP代謝されるため腎機能による用量調節は不要',
     periop: '深部真菌症治療中は手術当日も継続するが, 腎機能低下例では静注から経口へのタイミングを術前に確認する. 麻酔科的に最重要なのはCYP2C19, CYP2C9, CYP3A4を介した強い阻害作用で, ミダゾラム, フェンタニルの鎮静・鎮痛作用が著明に増強・遷延しうるため大幅な減量が必要となることがある. 免疫抑制薬 (タクロリムス, シクロスポリン, シロリムス) の濃度上昇, スタチン, ワルファリンの作用増強にも注意する. QT延長のリスクがあり電解質異常やQT延長作用のある薬剤の併用に注意する. 視覚異常 (羞明, 霧視) は投与中-投与直後に出現しうるため, 術後の意識状態評価や神経学的評価と混同しないよう申し送りする',
     mechanism: '真菌のCYP51を阻害しエルゴステロール合成を阻害する. 主にCYP2C19, CYP2C9, CYP3A4で代謝され, 特にCYP2C19の遺伝子多型により代謝能が大きく異なるため血中濃度の個人差が大きく, 薬物動態は用量に対して非線形である',
+    packageInsertRevision: '2026年6月改訂 第10版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050557',
     notes: [
@@ -4483,10 +4392,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: 'ファンガード点滴用25mg, 50mg, 75mg',
     dilution: '生理食塩液またはブドウ糖注射液で溶解する (注射用水では力価が低下するため不可)',
-    dose: '・アスペルギルス症: 50-150mg (重症例は300mgまで) を1日1回点滴静注\n'
-        '・カンジダ症: 50mg (重症例は300mgまで) を1日1回点滴静注\n'
-        '・造血幹細胞移植時の真菌感染予防: 50mgを1日1回点滴静注\n'
-        '・投与速度: 75mg以下は30分以上, 75mgを超える場合は1時間以上かけて点滴静注',
+    dose: '1. アスペルギルス症: 1日1回50-150mgを点滴静注 (重症・難治例は1日300mgまで)\n2. カンジダ症: 1日1回50mgを点滴静注 (重症・難治例は1日300mgまで)\n3. 造血幹細胞移植時のアスペルギルス症・カンジダ症の予防: 1日1回50mgを点滴静注\n4. 投与速度: 75mg以下は30分以上, 75mg超は1時間以上かけて点滴 (溶解に注射用水は不可)',
         doseLimit: '・1日300mgまで (重症例)\n・75mg以下は30分以上, 75mgを超える場合は1時間以上かけて点滴静注',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4496,6 +4402,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '主に糞中に排泄され, 腎機能障害による明確な用量調節基準は示されていない',
     periop: '他のアゾール系と異なりCYP代謝をほとんど受けず, CYPを阻害・誘導しないため, ミダゾラムやフェンタニル等の麻酔薬, タクロリムス・シクロスポリン等の免疫抑制薬との相互作用が乏しい. このため薬物相互作用リスクを避けたい周術期・多剤併用中のカンジダ症治療において第一選択となりうる. 手術当日も継続してよく休薬の必要性は乏しい. シロリムスとの併用でシロリムスのAUCが上昇する点のみ注意する',
     mechanism: '真菌細胞壁の主要構成成分である1,3-β-D-グルカンの合成酵素を選択的に阻害し, 細胞壁合成を阻害することで抗真菌作用を示す. 哺乳類細胞には細胞壁が存在しないため選択毒性が高い',
+    packageInsertRevision: '2024年6月改訂 第3版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051442',
     notes: [
@@ -4579,9 +4486,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: 'カンサイダス点滴静注用50mg, 70mg',
     dilution: '生理食塩液または乳酸リンゲル液を用いて希釈する (ブドウ糖液とは配合不可)',
-    dose: '・発熱性好中球減少症のエンピリック治療, 侵襲性カンジダ症, 侵襲性アスペルギルス症のサルベージ療法: 投与初日に70mgを, 2日目以降は50mgを1日1回点滴静注 (体重80kg超では2日目以降も70mgを考慮)\n'
-        '・食道カンジダ症等: 50mgを1日1回点滴静注\n'
-        '・投与速度: 約1時間かけて緩徐に点滴静注 (急速投与は不可)',
+    dose: '1. 発熱性好中球減少症・侵襲性カンジダ症・アスペルギルス症: 初日70mg, 2日目以降50mgを1日1回, 約1時間かけて点滴静注\n2. 食道カンジダ症: 50mgを1日1回, 約1時間かけて点滴静注',
         doseLimit: '・1日70mgまで (体重80kg超では2日目以降も70mgまで考慮)\n・約1時間かけて緩徐に点滴静注 (急速投与は不可)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4591,6 +4496,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '軽度-中等度の腎機能障害では用量調節は不要とされる. 重度腎機能障害での確立した基準はない',
     periop: 'ミカファンギンと同様のキャンディン系薬剤であり, CYPを介した麻酔薬との相互作用は乏しいため周術期も継続しやすい. シクロスポリン併用でカスポファンギンのAUCが増加し肝障害リスクが上がる点, タクロリムス併用でタクロリムス血中濃度が低下する点に注意し, 免疫抑制薬内服中の移植患者では血中濃度モニタリングを行う. リファンピシン等の酵素誘導薬との併用でカスポファンギンの血中濃度が低下することがあり, 併用時は維持量を70mgへ増量することが添付文書上考慮されている',
     mechanism: '1,3-β-D-グルカン合成酵素を阻害し真菌細胞壁合成を阻害する (ミカファンギンと同じキャンディン系)',
+    packageInsertRevision: '2022年11月改訂 第2版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060341',
     notes: [
@@ -4679,10 +4585,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: 'ゾビラックス点滴静注用250 (バイアル), ゾビラックス錠200・400, ゾビラックス顆粒40%',
     dilution: '注射用水または生理食塩液10mLで溶解後, 100mL以上の輸液で希釈する (高濃度での急速投与は結晶化・腎障害のリスクとなる)',
-    dose: '・単純ヘルペスウイルス感染症 (静注): 5mg/kgを1日3回 (8時間毎), 1時間以上かけて点滴静注, 通常5-7日間\n'
-        '・単純ヘルペス脳炎, 免疫低下患者の帯状疱疹 (静注): 10mg/kgを1日3回, 1時間以上かけて点滴静注\n'
-        '・単純疱疹 (経口): 200mgを1日5回経口投与\n'
-        '・帯状疱疹, 造血幹細胞移植時の発症抑制 (経口): 800mg (発症抑制は200mg) を1日5回経口投与',
+    dose: '1. 免疫低下患者の単純疱疹・水痘・帯状疱疹 (静注): 1回5mg/kgを1日3回8時間ごと, 1時間以上かけて7日間点滴静注\n2. ヘルペス脳炎・髄膜炎 (静注): 1回5mg/kgを1日3回, 必要に応じ期間延長または1回10mg/kgまで増量\n3. 単純疱疹 (経口): 1回200mgを1日5回\n4. 帯状疱疹 (経口): 1回800mgを1日5回\n5. 造血幹細胞移植時の単純疱疹発症抑制 (経口): 1回200mgを1日5回, 移植7日前から35日後まで',
         doseLimit: '・静注: 1回10mg/kgまで, 8時間ごと (1日3回) を超えない\n・静注は1回1時間以上かけて点滴静注 (急速投与は不可)\n・経口: 1回800mgまで, 1日5回まで',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4692,6 +4595,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: '静注 (体重換算) はクレアチニンクリアランス50超で8時間毎, 25-50で12時間毎, 10-25で24時間毎, 10未満で24時間毎に半量とする. 経口はクレアチニンクリアランス25超で通常投与, 10-25で単純疱疹は1日5回のまま・帯状疱疹は1日3回に減回, 10未満はいずれも1日2回に減量する. 血液透析患者は透析後に投与する',
     periop: 'ヘルペス脳炎・重症帯状疱疹などの治療中は手術当日も継続する. 麻酔科的に最重要なのは (1) 急速静注や高濃度投与による急性腎障害・結晶尿のリスクで, 周術期は十分な補液 (尿量確保) のもとで1時間以上かけてゆっくり投与し, 脱水状態 (絶飲食・出血) では特に注意する, (2) 高用量や腎機能低下時に振戦, 傾眠, せん妄, 痙攣などの精神神経症状 (神経毒性) が出現しうるため, 術後のせん妄や覚醒遅延との鑑別に留意する, (3) プロベネシド, テオフィリン, ミコフェノール酸モフェチルとの相互作用がある, の3点である. CYPを介した麻酔薬との直接的相互作用は乏しい',
     mechanism: 'ウイルスのチミジンキナーゼによりリン酸化され活性型 (三リン酸体) となり, ウイルスDNAポリメラーゼを競合的に阻害するとともにDNA鎖に取り込まれて鎖伸長を停止させる. ヒト細胞のキナーゼによるリン酸化効率は低く選択毒性が高い',
+    packageInsertRevision: '2026年2月改訂 第3版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051720',
     notes: [
@@ -4744,10 +4648,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'バルトレックス',
     category: DrugCategory.antimicrobial,
     spec: 'バルトレックス錠500, バルトレックス顆粒50%',
-    dose: '・単純疱疹: 500mgを1日2回経口投与\n'
-        '・帯状疱疹: 1000mgを1日3回経口投与\n'
-        '・水痘: 1000mgを1日3回経口投与\n'
-        '・性器ヘルペスの再発抑制: 500mgを1日1回経口投与',
+    dose: '1. 単純疱疹: 1回500mgを1日2回\n2. 帯状疱疹・水痘: 1回1000mgを1日3回\n3. 性器ヘルペスの再発抑制: 1回500mgを1日1回 (HIV患者でCD4 100/mm3以上は1回500mgを1日2回)\n4. 造血幹細胞移植時の単純疱疹発症抑制: 1回500mgを1日2回, 移植7日前から35日後まで',
         doseLimit: '・1回1000mgまで, 1日3回まで (帯状疱疹, 水痘)',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -4757,6 +4658,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: 'クレアチニンクリアランス50以上は通常量. 30-49は投与間隔を12時間毎に延長. 10-29は500mgを24時間毎など大幅減量. 10未満はさらに減量 (250mgを24時間毎など). 血液透析で約70%除去されるため透析後に投与する',
     periop: '帯状疱疹・水痘の治療中は手術当日朝まで内服を継続し, 術後の絶食期間は国内に注射剤がないため静注アシクロビルへ切替える. 麻酔科的にはアシクロビルと同様, 高用量・腎機能低下時の精神神経症状 (意識障害, せん妄, 痙攣) に注意し, 術後せん妄との鑑別を要する. 脱水状態では腎機能が低下しアシクロビルの蓄積・神経毒性のリスクが高まるため, 術前絶飲食下では補液を確保する. CYPを介した麻酔薬との直接的相互作用はない',
     mechanism: 'アシクロビルのL-バリルエステルプロドラッグである. 経口吸収後, 主に腸管・肝臓のバラシクロビル加水分解酵素によりアシクロビルに変換され, アシクロビルと同じ機序 (ウイルスDNAポリメラーゼ阻害) で抗ウイルス作用を示す',
+    packageInsertRevision: '2026年2月改訂 第3版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00046311',
     notes: [
@@ -4810,9 +4712,7 @@ const List<Drug> kAntimicrobialDrugs = [
     category: DrugCategory.antimicrobial,
     spec: 'デノシン点滴静注用500mg',
     dilution: '生理食塩液, 5%ブドウ糖液, リンゲル液または乳酸リンゲル液で希釈し10mg/mLを超えない濃度とする',
-    dose: '・初期治療: ガンシクロビルとして1回体重1kg当たり5mgを1日2回 (12時間毎), 1時間以上かけて点滴静注, 14-21日間\n'
-        '・維持治療: 体重1kg当たり1日6mgを週5日, または1日5mgを週7日, いずれも1時間以上かけて点滴静注\n'
-        '・投与経路: 組織刺激性が強く急速静注・筋注・皮下注は禁忌. 必ず末梢または中心静脈から緩徐に点滴する',
+    dose: '1. CMV感染症の初期治療: 1回5mg/kgを1日2回12時間ごと, 1時間以上かけて点滴静注\n2. 維持治療: 1日6mg/kgを週5日, または1日5mg/kgを週7日, 1時間以上かけて点滴静注\n3. 再発時: 初期治療の用法用量で再投与\n4. 腎機能低下時: 障害の程度に応じて適宜減量',
         doseLimit: '・初期治療: 1回5mg/kgを12時間ごと (1日2回), 14-21日間\n・1回1時間以上かけて点滴静注 (急速静注・筋注・皮下注は禁忌)',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4822,6 +4722,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: 'クレアチニンクリアランス70以上: 初期治療5.0mg/kg 12時間毎, 維持治療5.0mg/kg 24時間毎. 50-69: 初期2.5mg/kg 12時間毎, 維持2.5mg/kg 24時間毎. 25-49: 初期2.5mg/kg 24時間毎, 維持1.25mg/kg 24時間毎. 10-24: 初期1.25mg/kg 24時間毎, 維持0.625mg/kg 24時間毎. 10未満: 初期1.25mg/kgを透析後週3回, 維持0.625mg/kgを透析後週3回',
     periop: 'サイトメガロウイルス感染症 (臓器移植後等) の治療・予防中は手術当日も継続するが, 強い骨髄抑制作用 (好中球減少, 血小板減少, 貧血) があるため, 術前に直近の血算を確認し, 高度の血球減少があれば執刀医・感染症科と休薬・減量を相談する. 血小板減少がある場合は硬膜外麻酔・脊髄くも膜下麻酔などの区域麻酔の適応を慎重に判断する. ジドブジンとの併用で好中球減少が相加的に増強し, イミペネム・シラスタチンとの併用で痙攣の報告があるため周術期の抗菌薬選択にも注意する. CYPを介した麻酔薬との直接的な相互作用はない',
     mechanism: 'ウイルスのUL97キナーゼ等によりリン酸化され活性型三リン酸体となり, ウイルスDNAポリメラーゼを競合的に阻害してDNA合成を停止させる. アシクロビルよりサイトメガロウイルスに対する活性が強いが, 骨髄毒性・生殖毒性が強い',
+    packageInsertRevision: '2025年12月改訂 第4版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00051509',
     notes: [
@@ -4882,7 +4783,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'タミフル',
     category: DrugCategory.antimicrobial,
     spec: 'タミフルカプセル75, タミフルドライシロップ3%',
-    dose: '・治療: 1回75mgを1日2回, 5日間経口投与\n・予防: 1回75mgを1日1回, 7-10日間経口投与',
+    dose: '1. インフルエンザ治療: 1回75mgを1日2回, 5日間経口\n2. インフルエンザ予防: 1回75mgを1日1回, 7-10日間経口',
     doseLimit: '・治療: 1回75mgを1日2回, 5日間\n・予防: 1回75mgを1日1回, 7-10日間',
     forms: DrugFormAvailability(
       hasInjection: false,
@@ -4892,6 +4793,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: 'クレアチニンクリアランス30超: 通常量. 10-30: 治療は1回75mgを1日1回, 予防は1回75mgを隔日投与とする. 透析患者は専門的な用量調節を要する',
     periop: 'インフルエンザ罹患中の周術期患者では, 待機手術は治癒後まで延期するのが原則である. やむを得ず手術が必要な場合, 内服のみの薬剤であるため周術期の絶飲食期間中は経鼻胃管等での投与を検討するか, 静注可能なペラミビルへの切替を考慮する. 異常行動 (特に小児・未成年) が重大な副作用として注意喚起されており, 術後の覚醒時興奮やせん妄との鑑別に留意し, 投与後少なくとも2日間は転落防止などの観察を行う. CYPを介した麻酔薬との相互作用は乏しい',
     mechanism: 'ウイルスのノイラミニダーゼを選択的に阻害し, 感染細胞表面からの新生ウイルス粒子の遊離を阻止することで体内でのウイルス増殖・拡散を抑制する. プロドラッグであり肝エステラーゼにより活性代謝物オセルタミビルカルボキシラートに変換される',
+    packageInsertRevision: '2024年10月改訂 第2版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00050037',
     notes: [
@@ -4955,7 +4857,7 @@ const List<Drug> kAntimicrobialDrugs = [
     brand: 'ラピアクタ',
     category: DrugCategory.antimicrobial,
     spec: 'ラピアクタ点滴静注液バッグ300mg (300mg/60mL, 生食希釈済み), ラピアクタ点滴静注液バイアル150mg (150mg/15mL)',
-    dose: '・通常: 300mgを15分以上かけて単回点滴静注\n・重症化リスクの高い患者・重症患者: 1日1回600mgを点滴静注し, 症状に応じ連日反復投与可能',
+    dose: '1. インフルエンザ治療: 300mgを15分以上かけて単回点滴静注\n2. 重症化のおそれのある患者: 1日1回600mgを15分以上かけて点滴静注, 症状に応じ連日反復可',
     doseLimit: '・重症患者: 1日600mgまで, 連日反復投与可\n・15分以上かけて点滴静注',
     forms: DrugFormAvailability(
       hasInjection: true,
@@ -4965,6 +4867,7 @@ const List<Drug> kAntimicrobialDrugs = [
     renalAdjust: 'クレアチニンクリアランス50以上: 通常量 (300mg, 重症化リスク患者600mg). 30-50: 100mg (重症化リスク患者200mg). 10-30: 50mg (重症化リスク患者100mg). さらなる腎機能低下例や血液透析患者は添付文書のクレアチニンクリアランス別投与量に従いさらに減量するか透析後に投与する',
     periop: '単回静注で治療が完結しうる唯一の抗インフルエンザ薬であり, 経口摂取不能な周術期・ICU患者や, 緊急手術が避けられないインフルエンザ罹患患者において内服薬 (オセルタミビル等) の代替として有用である. CYP酵素の阻害・誘導作用がなくP糖蛋白との相互作用も報告されていないため, 麻酔薬・鎮静薬との薬物相互作用は乏しい. 待機手術ではインフルエンザ治癒後まで延期するのが原則だが, 緊急手術が必要な場合は本剤投与後の呼吸器合併症・二次感染のリスクを念頭に周術期管理を行う',
     mechanism: 'ウイルスのノイラミニダーゼを選択的かつ持続的に阻害し, 感染細胞からの新生ウイルス粒子の遊離を阻止することで増殖を抑制する. オセルタミビルと異なりプロドラッグではなく, 静注により速やかに有効血中濃度に達する',
+    packageInsertRevision: '2019年12月改訂 第3版',
     packageInsertReviewed: true,
     packageInsertUrl: 'https://www.kegg.jp/medicus-bin/japic_med?japic_code=00060652',
     notes: [

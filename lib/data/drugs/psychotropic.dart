@@ -9,10 +9,10 @@ const List<Drug> kPsychotropicDrugs = [
     spec: '5mg/1ml/A',
     dilution: '原液 5mg/ml. 少量投与時の希釈は院内手順で濃度を確認',
     concentration: '5mg/ml',
-    dose:
-        '・承認用量: 5mg iv/imを1日1-2回 (統合失調症/そう病の緊急興奮)\n'
-        '・周術期せん妄: 適応外. 原因治療後も危険な過活動が続く場合に限り, 0.125-0.5mgから少量滴定を検討',
+    dose: '1. 統合失調症・そう病の急激な精神運動興奮 (緊急時): 5mg/回 im/iv, 1日1-2回\n2. 周術期せん妄の過活動型 (添文外): 0.125-0.5mgから少量滴定し15-30分後に再評価',
     mechanism: '中枢ドパミンD2受容体を遮断する定型抗精神病薬 (ブチロフェノン系)',
+    packageInsertRevision: '2025年5月改訂 第4版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/400093_1179404A1070_1_21',
     notes: [
       DrugNote(
         '周術期での位置づけ',

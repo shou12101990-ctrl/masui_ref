@@ -8,8 +8,10 @@ const List<Drug> kSteroidDrugs = [
     category: DrugCategory.steroid,
     spec: '100mg/V, 250mg/V',
     dilution: '付属溶解液で溶解後, NSなどで希釈',
-    dose: '・周術期カバー 導入時100mg iv → 200mg/24h持続\n・アナフィラキシー 100mg iv',
+    dose: '1. 緊急時 (副腎クリーゼ・ショック): 100-200mg/回 iv/div/im\n2. 通常量: 50-100mg/回 iv/div/im, 1日1-4回\n3. 気管支喘息: 初回100-500mg 緩徐iv → 50-200mg/回 4-6hおき追加\n4. 小児喘息: 2歳以上 初回5-7mg/kg → 6hおき, 2歳未満 初回5mg/kg → 6-8hおき\n5. 周術期ステロイドカバー (添文外): 導入時100mg iv → 200mg/24h持続',
     mechanism: '糖質コルチコイド＋鉱質コルチコイド作用 (生理的ステロイド, コルチゾール)',
+    packageInsertRevision: '2026年3月改訂 第6版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_2452400D1084_3_08',
     notes: [
       DrugNote('周術期ステロイドカバー',
           'PSL換算5mg/day以上を1ヶ月以上内服している場合, 手術侵襲による急性副腎不全リスクがある.\n'
@@ -35,9 +37,11 @@ const List<Drug> kSteroidDrugs = [
     category: DrugCategory.steroid,
     spec: '40mg/V, 125mg/V, 500mg/V, 1000mg/V',
     dilution: '付属溶解液 or NS で溶解',
-    dose: '・アナフィラキシー 125mg iv\n・パルス療法 500-1000mg/day × 3日',
+    dose: '1. 急性循環不全: 出血性ショック 125-2000mg/回, 感染性ショック 1000mg/回 緩徐iv\n2. 気管支喘息: 初回40-125mg iv → 40-80mg/回 4-6hおき追加\n3. ステロイドパルス (ネフローゼ・多発性硬化症・リウマチ性疾患): 500-1000mg/日 iv\n4. 急性脊髄損傷 (受傷8h以内): 30mg/kg 15分div → 45分休薬 → 5.4mg/kg/h 23時間\n5. アナフィラキシー (添文外): 125mg iv',
     doseLimit: '・パルス療法は1日500-1000mgを3日間まで (1クールとし数週ごとに反復)',
     mechanism: '強力な糖質コルチコイド作用 (鉱質コルチコイド作用なし)',
+    packageInsertRevision: '2026年3月改訂 第4版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_2456400D1067_3_06',
     notes: [
       DrugNote('使用場面',
           '・アナフィラキシー: ソルメド125mg iv (即効性はなくアドレナリンが第一選択).\n'
@@ -59,8 +63,10 @@ const List<Drug> kSteroidDrugs = [
     category: DrugCategory.steroid,
     spec: '1.65mg/mL/A, 3.3mg/mL/A (6.6mg/2mL)',
     dilution: '原液または NS 希釈',
-    dose: '・制吐 4-8mg iv\n・脳浮腫 10mg → 4mg 6hおき',
+    dose: '1. 脳浮腫・外科的ショック・術中気管支痙攣・輸血副作用: 1.65-6.6mg/回 iv, 3-6hおき\n2. 点滴静注の場合: 1.65-8.3mg/回, 1日1-2回\n3. アナフィラキシーショック: 1.65-6.6mg/回 iv/div\n4. 抗癌剤の悪心・嘔吐: 3.3-16.5mg/日 iv, 1日1-2回に分割 (1日最大16.5mg)\n5. PONV予防 (添文外): 4-8mg iv 導入時 単回',
     mechanism: '最強力の糖質コルチコイド作用 (鉱質コルチコイド作用なし, 半減期36-54h)',
+    packageInsertRevision: '2026年4月改訂 第6版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/112268_2454405H1024_3_11',
     notes: [
       DrugNote('PONV予防・制吐',
           'PONV予防: 導入時4-8mg iv (PONVハイリスクでは 5HT3拮抗薬＋DEX＋ドロペリドール など多剤併用が推奨).\n'

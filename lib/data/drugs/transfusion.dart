@@ -7,8 +7,10 @@ const List<Drug> kTransfusionDrugs = [
     brand: '献血アルブミン5% / ブミネート',
     category: DrugCategory.transfusion,
     spec: '250ml/V (等張)',
-    dose: '循環血漿量の補充 (出血・血漿喪失)',
+    dose: '1. 出血性ショック: 100-250mL/回 (アルブミン5-12.5g) 緩徐iv/div\n2. 低アルブミン血症 (熱傷・ネフローゼ・肝硬変): 同量を緩徐div (急速投与で心過負荷・肺水腫)',
     mechanism: '等張アルブミン. 膠質浸透圧を保ち循環血漿量を維持',
+    packageInsertRevision: '2023年5月改訂 第1版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/580842_6343410X1088_1_07',
     notes: [
       DrugNote('使い方',
           '・等張で投与量とほぼ同量の血漿増量効果. 出血・熱傷・敗血症などの volume 補充.\n'
@@ -21,8 +23,10 @@ const List<Drug> kTransfusionDrugs = [
     brand: '献血アルブミン25% / ブミネート25%',
     category: DrugCategory.transfusion,
     spec: '50ml/V (高張)',
-    dose: '低Alb血症・浮腫を伴う循環血漿量減少',
+    dose: '1. 低アルブミン血症 (熱傷・ネフローゼ・肝硬変): 20-50mL/回 (アルブミン5-12.5g) 緩徐iv/div\n2. 出血性ショック: 同量を緩徐div (循環血漿量が急増するため輸注速度を調節)',
     mechanism: '高張アルブミン. 強い膠質浸透圧で間質から血管内へ水を移動させる',
+    packageInsertRevision: '2025年1月改訂 第2版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/580842_6343410X5210_2_11',
     notes: [
       DrugNote('使い方',
           '・低アルブミン血症で浮腫・腹水を伴う症例の血漿量補正 (投与量の約3-4倍の血漿量増加).\n'
@@ -34,8 +38,10 @@ const List<Drug> kTransfusionDrugs = [
     brand: 'RCC-LR (照射赤血球液)',
     category: DrugCategory.transfusion,
     spec: '1単位 約140ml, 2単位 約280ml',
-    dose: '2単位輸血で成人 Hb 約1.5g/dL 上昇 (体重あたり 3-4ml/kgで約1g/dL)',
+    dose: '1. 血中赤血球不足・その機能廃絶: ろ過装置付き輸血器具で必要量を輸注 (添文に定量規定なし)\n2. 輸血速度 (成人): 最初の10-15分は1mL/分, その後5mL/分\n3. 輸血速度 (低出生体重児, うっ血性心不全なし): 1-2mL/kg/h\n4. 増加量の目安 (使用指針, 添文外): 2単位 約280mLでHb約1.5g/dL上昇',
     mechanism: '酸素運搬能の改善 (Hb補充)',
+    packageInsertRevision: '2026年8月改訂 第3版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530286_6342410X3032_1_07',
     notes: [
       DrugNote('適応・目安',
           '・Hb 7g/dL以上を維持するのが一般的なトリガー (心疾患・出血進行中は高めに).\n'
@@ -51,8 +57,10 @@ const List<Drug> kTransfusionDrugs = [
     brand: 'FFP-LR',
     category: DrugCategory.transfusion,
     spec: '1単位 約120ml, 2単位 約240ml',
-    dose: '初期 10-15ml/kg (PT/APTT延長・フィブリノゲン低下の補正)',
+    dose: '1. 血液凝固因子の補充: 1日200-400mL, 重篤時 (ショック・敗血症など)は800mLまで\n2. 融解: 容器のまま30-37℃で融解し, ろ過装置付き輸血器具で輸注\n3. 輸血速度 (成人): 最初の10-15分は1mL/分, その後5mL/分\n4. 投与量の目安 (使用指針, 添文外): 10-15mL/kgで凝固因子活性が20-30%上昇',
     mechanism: '凝固因子・フィブリノゲンの補充',
+    packageInsertRevision: '2026年8月改訂 第3版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530286_6342406X7031_1_09',
     notes: [
       DrugNote('適応・目安',
           '・PT-INR>2.0 or APTT基準2倍以上, フィブリノゲン<150mg/dL の出血時.\n'
@@ -67,8 +75,10 @@ const List<Drug> kTransfusionDrugs = [
     brand: 'PC-LR (照射濃厚血小板)',
     category: DrugCategory.transfusion,
     spec: '10単位 約200ml (血小板 約2×10¹¹)',
-    dose: '血小板 5万/μL未満の出血時・観血的処置前に輸血',
+    dose: '1. 血小板減少症を伴う疾患: ろ過装置付き輸血器具で必要量を輸注 (添文に定量規定なし)\n2. 輸血速度 (成人): 最初の10-15分は1mL/分, その後5mL/分\n3. 増加量の目安 (使用指針, 添文外): 10単位 約200mLで成人 血小板約3-5万/mcL上昇',
     mechanism: '血小板の補充 (一次止血の改善)',
+    packageInsertRevision: '2025年7月改訂 第2版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530286_6342411X1034_1_06',
     notes: [
       DrugNote('適応・目安',
           '・大量出血・DIC・抗血小板薬下の出血で 5万/μL未満.\n'
@@ -101,8 +111,10 @@ const List<Drug> kTransfusionDrugs = [
     brand: 'ハプトグロビン静注',
     category: DrugCategory.transfusion,
     spec: '2000単位/V, 4000単位/V',
-    dose: '溶血時 4000単位 div',
+    dose: '1. 溶血反応に伴うヘモグロビン血症・ヘモグロビン尿症: 4000単位/回 (2瓶 200mL) 緩徐div, 症状により反復\n2. 体外循環時: 灌流液中に投与\n3. 投与速度: 急速投与で血圧低下するためできるだけ緩徐に',
     mechanism: '遊離ヘモグロビンと結合し腎尿細管障害 (ヘモグロビン尿性腎症)を防ぐ',
+    packageInsertRevision: '2023年11月改訂 第1版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/580842_6343419X1046_1_04',
     notes: [
       DrugNote('適応',
           '・大量輸血・自己血大量返血・体外循環・溶血性輸血反応などで遊離Hbが増加した時.\n'

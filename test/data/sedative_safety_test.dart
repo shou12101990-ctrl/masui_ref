@@ -17,13 +17,13 @@ void main() {
       final drug = kSedativeDrugs.singleWhere(
         (d) => d.name.contains('デクスメデトミジン'),
       );
-      expect(drug.dose, contains('6mcg/kg/hで10分'));
+      expect(drug.dose, contains('6mcg/kg/h で10分'));
       expect(drug.dose, contains('総量1mcg/kg'));
     });
 
     test('フルマゼニルの通常総投与量上限は1mg', () {
       final drug = kSedativeDrugs.singleWhere((d) => d.name.contains('フルマゼニル'));
-      expect(drug.dose, contains('総量は通常1mgまで'));
+      expect(drug.dose, contains('総量1mgまで'));
       expect(drug.dose, isNot(contains('20分毎')));
     });
 

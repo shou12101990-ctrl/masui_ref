@@ -35,15 +35,11 @@ const List<Drug> kSedativeDrugs = [
     spec: '200mg/20mL, 500mg/50mL, 1000mg/100mL',
     dilution: '原液',
     concentration: '10mg/mL',
-    dose:
-        '全身麻酔導入: 0.5mg/kg/10秒で就眠まで投与. 通常2.0-2.5mg/kgで就眠.\n'
-        '全身麻酔維持: 4-10mg/kg/hで調節し, 鎮痛薬を併用.\n'
-        '成人ICU人工呼吸中鎮静: 0.3mg/kg/hで開始し, 通常0.3-3.0mg/kg/h.',
+    dose: '1. 全身麻酔の導入: 0.5mg/kg/10秒 で就眠まで静注 (通常2.0-2.5mg/kg)\n2. 全身麻酔の維持: 4-10mg/kg/h\n3. ICU人工呼吸中の鎮静: 0.3mg/kg/h で開始, 通常0.3-3.0mg/kg/h',
     mechanism: 'GABA-A受容体機能を促進し, 中枢神経系を可逆的に抑制する静脈麻酔薬.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2023年9月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/112268_1119402A1022_2_06',
+    packageInsertRevision: '2026年8月改訂 第2版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/112268_1119402A1022_2_07',
     contraindications: [
       DrugContraindication('本剤または本剤成分に対する過敏症の既往', '再投与で重篤な過敏反応を起こすおそれがある.'),
       DrugContraindication('小児等への集中治療における人工呼吸中の鎮静', '海外で小児等の死亡例が報告されている.'),
@@ -103,13 +99,11 @@ const List<Drug> kSedativeDrugs = [
     spec: '300mg, 500mg',
     dilution: '添付の注射用水12mL (300mg) / 20mL (500mg)',
     concentration: '2.5% (25mg/mL)',
-    dose:
-        '導入: 最初に2-4mL (50-100mg)を投与し反応を観察. 応答がなくなるまで追加し, 就眠量の半量ないし同量を追加して他の麻酔法へ移行.',
+    dose: '1. 全身麻酔の導入: まず50-100mg (2.5%で2-4mL)を静注し反応を観察, 就眠量の半量-同量を追加\n2. 短時間麻酔: 50-75mg を10-15秒で静注, 必要時同量追加 (1回最大1g)\n3. 局所麻酔薬・吸入麻酔薬との併用: 50-100mg を間歇静注\n4. 局所麻酔薬中毒・破傷風等の痙攣: 50-200mg を痙攣が止まるまで徐々に静注\n5. 電撃療法時の麻酔: 300mg を25-35秒で静注',
     mechanism: 'GABA-A受容体機能を増強する超短時間作用型バルビツール酸系静脈麻酔薬.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2025年4月改訂',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530100_1115400X1027_3_01',
+    packageInsertRevision: '2025年4月作成 第1版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530100_1115400X1027_3_01',
     contraindications: _barbiturateContraindications,
     cautiousUse: _barbiturateCautions,
     notes: [
@@ -143,13 +137,11 @@ const List<Drug> kSedativeDrugs = [
     spec: '500mg/V',
     dilution: '添付の注射用水20mL',
     concentration: '2.5% (25mg/mL)',
-    dose:
-        '導入: 最初に2-4mL (50-100mg)を投与し反応を観察. 応答がなくなるまで追加し, 就眠量の半量ないし同量を追加して他の麻酔法へ移行.',
+    dose: '1. 全身麻酔の導入: まず50-100mg (2.5%で2-4mL)を静注し反応を観察, 就眠量の半量-同量を追加\n2. 短時間麻酔: 50-75mg を10-15秒で静注, 必要時同量追加 (1回最大1g)\n3. 局所麻酔薬・吸入麻酔薬との併用: 50-100mg を間歇静注\n4. 局所麻酔薬中毒・破傷風等の痙攣: 50-200mg を痙攣が止まるまで徐々に静注\n5. 電撃療法時の麻酔: 300mg を25-35秒で静注',
     mechanism: 'GABA-A受容体機能を増強する超短時間作用型バルビツール酸系静脈麻酔薬.',
     packageInsertReviewed: true,
     packageInsertRevision: '2022年3月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530169_1115403D3043_1_03',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/530169_1115403D3043_1_04',
     contraindications: _barbiturateContraindications,
     cautiousUse: _barbiturateCautions,
     notes: [
@@ -182,16 +174,12 @@ const List<Drug> kSedativeDrugs = [
     spec: '10mg/2mL/A',
     dilution: '原液5mg/mL. 持続投与時の希釈は施設手順による',
     concentration: '5mg/mL (原液)',
-    dose:
-        '麻酔前投薬: 成人0.08-0.10mg/kgを手術30-60分前に筋注.\n'
-        '全身麻酔導入・維持: 成人0.15-0.30mg/kgを1分以上かけて静注. 必要時は初回量の半量ないし同量を追加.\n'
-        '成人ICU鎮静: 導入0.03mg/kgを1分以上, 必要時追加 (総量0.30mg/kgまで). 維持0.03-0.06mg/kg/hで開始.',
+    dose: '1. 麻酔前投薬: 0.08-0.10mg/kg を手術30-60分前に筋注\n2. 全身麻酔の導入・維持: 0.15-0.30mg/kg を1分以上かけて静注 (追加は初回量の半量-同量)\n3. ICU鎮静の導入: 0.03mg/kg を1分以上かけて静注, 追加0.03mg/kg (総量0.30mg/kgまで)\n4. ICU鎮静の維持: 0.03-0.06mg/kg/h で開始 (推奨範囲0.03-0.18mg/kg/h)\n5. 歯科・口腔外科の処置時鎮静: 初回1-2mg を1-2mg/分で静注, 追加0.5-1mg (総量5mgまで)',
         doseLimit: '・成人ICU鎮静の導入: 追加投与を含め総量0.30mg/kgまで.',
     mechanism: 'ベンゾジアゼピン結合部位を介してGABA-A受容体機能を増強する.',
     packageInsertReviewed: true,
     packageInsertRevision: '2025年11月改訂 第2版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/270428_1124401A1060_1_21',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/270428_1124401A1060_1_21',
     contraindications: [
       DrugContraindication('本剤成分に対する過敏症の既往', '再投与で重篤な過敏反応を起こすおそれがある.'),
       DrugContraindication('急性閉塞隅角緑内障', '抗コリン作用により眼圧が上昇し, 症状を悪化させることがある.'),
@@ -247,16 +235,12 @@ const List<Drug> kSedativeDrugs = [
     category: DrugCategory.sedative,
     spec: '20mg/V, 50mg/V',
     dilution: '通常は生理食塩液で溶解. 乳酸リンゲル液は溶解液に使用不可',
-    dose:
-        '全身麻酔導入: 成人12mg/kg/hで意識消失まで持続注入し, 年齢・状態により減速.\n'
-        '維持: 1mg/kg/hで開始し適宜調節 (上限2mg/kg/h). 覚醒徴候時は最大0.2mg/kg追加可.\n'
-        '消化器内視鏡鎮静: 3mgを15秒以上かけて投与. 不十分なら2分以上空け1mgずつ追加.',
+    dose: '1. 全身麻酔の導入: 12mg/kg/h で意識消失まで持続静注\n2. 全身麻酔の維持: 1mg/kg/h で開始し適宜調節 (上限2mg/kg/h)\n3. 覚醒徴候時の追加: 1回0.2mg/kg まで静注\n4. 消化器内視鏡診療時の鎮静: 初回3mg を15秒以上, 追加1mgずつ (2分以上あける)',
         doseLimit: '・全身麻酔維持の投与速度は2mg/kg/hまで.\n・覚醒徴候時の追加投与は1回0.2mg/kgまで.\n・消化器内視鏡鎮静の追加投与は2分以上空けて1mgずつ.',
     mechanism: 'ベンゾジアゼピン結合部位を介してGABA-A受容体機能を増強する超短時間作用型鎮静薬.',
     packageInsertReviewed: true,
     packageInsertRevision: '2025年11月改訂 第5版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/770098_1119403F1024_1_04',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/770098_1119403F1024_1_04',
     contraindications: [
       DrugContraindication('本剤成分に対する過敏症の既往', '再投与で重篤な過敏反応を起こすおそれがある.'),
       DrugContraindication('急性閉塞隅角緑内障', '抗コリン作用により眼圧が上昇し, 症状を悪化させることがある.'),
@@ -310,16 +294,12 @@ const List<Drug> kSedativeDrugs = [
     spec: '200mcg/2mL/V, 200mcg/50mLシリンジ',
     dilution: '200mcg/2mLを生理食塩液48mLで希釈',
     concentration: '4mcg/mL',
-    dose:
-        '成人ICU・成人非挿管鎮静: 6mcg/kg/hで10分負荷 (総量1mcg/kg)後, 0.2-0.7mcg/kg/h. 維持から開始も可.\n'
-        '小児ICU: 0.2mcg/kg/hで開始し, 6歳以上0.2-1.0, 6歳未満0.2-1.4mcg/kg/h.\n'
-        '小児非侵襲的処置: 2歳以上12mcg/kg/h, 1か月-2歳未満9mcg/kg/hを10分負荷後, 1.5mcg/kg/h.',
+    dose: '1. ICU人工呼吸中・離脱後の鎮静: 6mcg/kg/h で10分負荷 (総量1mcg/kg)後, 0.2-0.7mcg/kg/h で維持\n2. 成人の局所麻酔下・非挿管下の鎮静: 6mcg/kg/h で10分負荷 (総量1mcg/kg)後, 0.2-0.7mcg/kg/h で維持\n3. 小児ICU鎮静 (負荷なし): 0.2mcg/kg/h で開始, 6歳未満0.2-1.4mcg/kg/h, 6歳以上0.2-1.0mcg/kg/h\n4. 小児の非侵襲的処置時鎮静: 2歳以上12mcg/kg/h, 1か月以上2歳未満9mcg/kg/h を10分負荷後, 1.5mcg/kg/h',
         doseLimit: '・成人ICU・非挿管鎮静の維持投与は0.7mcg/kg/hまで.\n・小児ICU鎮静: 6歳以上は1.0mcg/kg/h, 6歳未満は1.4mcg/kg/hまで.\n・急速静注は行わず, 負荷投与は10分かけて行う.',
     mechanism: '中枢性α2アドレナリン受容体を介して鎮静・鎮痛補助作用を示す.',
     packageInsertReviewed: true,
-    packageInsertRevision: '2023年2月改訂',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_1129400A1054_2_02',
+    packageInsertRevision: '2026年8月改訂 第3版',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/672212_1129400A1054_2_03',
     contraindications: [
       DrugContraindication('本剤成分に対する過敏症の既往', '再投与で重篤な過敏反応を起こすおそれがある.'),
     ],
@@ -369,15 +349,12 @@ const List<Drug> kSedativeDrugs = [
     spec: '50mg/5mL/A, 200mg/20mL/V',
     dilution: '原液',
     concentration: '10mg/mL',
-    dose:
-        '初回1-2mg/kgを1分以上かけて静注. 必要時は初回量と同量または半量を追加.\n'
-        '点滴維持例: 最初30分0.1mg/kg/min, 以後0.05mg/kg/minを基準とし, 手術終了30分前に中止.',
+    dose: '1. 全身麻酔・吸入麻酔の導入 (静注): 初回1-2mg/kg を1分以上かけて緩徐に\n2. 追加: 初回量の半量-同量\n3. 点滴維持: 最初の30分0.1mg/kg/min, 以後0.05mg/kg/min',
         doseLimit: '・静脈内投与は1分以上かけて行い, 急速投与は避ける.',
     mechanism: '主にNMDA受容体を非競合的に阻害し, 解離性麻酔と鎮痛を生じる.',
     packageInsertReviewed: true,
     packageInsertRevision: '2025年4月改訂 第2版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_1119400A1031_4_01',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_1119400A1031_4_01',
     contraindications: [
       DrugContraindication('本剤成分に対する過敏症の既往', '再投与で重篤な過敏反応を起こすおそれがある.'),
       DrugContraindication(
@@ -416,14 +393,12 @@ const List<Drug> kSedativeDrugs = [
     spec: '0.5mg/5mL/A',
     dilution: '原液',
     concentration: '0.1mg/mL',
-    dose:
-        '初回0.2mgを緩徐静注. 4分以内に不十分なら0.1mg追加し, 以後1分間隔で0.1mgずつ追加. 総量は通常1mgまで, ICU領域では2mgまで.',
+    dose: '1. ベンゾジアゼピンによる鎮静の解除・呼吸抑制の改善: 初回0.2mg を緩徐静注\n2. 追加: 4分以内に不十分なら0.1mg, 以後1分間隔で0.1mgずつ (総量1mgまで, ICU領域は2mgまで)',
         doseLimit: '・総投与量は通常1mgまで, ICU領域では2mgまで.\n・追加投与は1分間隔で0.1mgずつ.',
     mechanism: 'ベンゾジアゼピン受容体に競合的に結合し, ベンゾジアゼピン系薬剤の作用を拮抗する.',
     packageInsertReviewed: true,
     packageInsertRevision: '2024年1月改訂 第1版',
-    packageInsertUrl:
-        'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670109_2219403A1035_1_06',
+    packageInsertUrl: 'https://www.pmda.go.jp/PmdaSearch/iyakuDetail/670109_2219403A1035_1_06',
     contraindications: [
       DrugContraindication(
         '本剤またはベンゾジアゼピン系薬剤に対する過敏症の既往',
